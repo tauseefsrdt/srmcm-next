@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://srmcem.ac.in/sitemap.xml
