@@ -153,7 +153,7 @@ const CampusInfrastructure = () => {
           {/* Header */}
           <div className="mb-4 sm:mb-14 reveal">
             <div className={`${eyebrow} !text-[#fff] before:!bg-[#fff]`}>
-              Section 9 · Campus Infrastructure
+              Campus Infrastructure
             </div>
 
             <h2 className={`${sectionTitle} text-white`}>

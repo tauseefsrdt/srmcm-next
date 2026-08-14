@@ -93,7 +93,7 @@ const CSR = () => {
     <section className="bg-gradient-to-r from-white via-[#dcc7c7] to-white overflow-hidden">
       <div className={`${section} `} id="csr">
         <div className="mb-14 reveal">
-          <div className={`${eyebrow} !text-[#1b4c7f] before:!bg-[#C11E24]`}>Section 11 · Social Responsibility</div>
+          <div className={`${eyebrow} !text-[#1b4c7f] before:!bg-[#C11E24]`}> Social Responsibility</div>
           <h2 className={`${sectionTitle}`}>CSR Initiatives <span className="text-[#C11E24]">Giving Back to Society</span></h2>
           <p className={`${sectionDesc} ${isExpanded ? "line-clamp-none" : "line-clamp-2 sm:line-clamp-none"}`}>
             Education at SRMCEM extends beyond classrooms. Through blood donation drives, National Cadet Corps (NCC), environmental campaigns, rural outreach programmes and social awareness initiatives, students develop leadership, responsibility and compassion. These experiences help shape socially responsible engineers and professionals who contribute positively to society while building successful careers.        </p>

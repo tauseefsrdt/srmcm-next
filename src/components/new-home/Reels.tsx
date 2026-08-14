@@ -119,7 +119,7 @@ const Reels = () => {
     <section className="bg-[#DBC5C5]">
       <div className={`${section} `}>
         <div className="mb-14 reveal">
-          <div className={`${eyebrow} before:!bg-[#C11E24]`}>Section 10 · Campus Life</div>
+          <div className={`${eyebrow} before:!bg-[#C11E24]`}> Campus Life</div>
           <h2 className={sectionTitle}>
             Vibrant Events.
             <span className="text-[#C11E24]"> Unforgettable Memories. </span>

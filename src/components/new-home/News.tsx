@@ -391,9 +391,9 @@ const News: React.FC = () => {
     <div className=" bg-[linear-gradient(180deg,#FFFFFF_0%,#DBC5C5_100%)]">
       <div className={`${section}`} id="news">
         <div className="text-center mb-2">
-          <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase text-[#1B3A6F] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-[#C11E24]">
+          {/* <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase text-[#1B3A6F] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-[#C11E24]">
             Section 7
-          </div>
+          </div> */}
         </div>
         <h2 className="text-center text-3xl lg:text-4xl font-bold">
           Latest <span className="text-[#C11E24]">News and Events</span>

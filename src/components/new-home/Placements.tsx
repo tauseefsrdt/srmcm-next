@@ -67,7 +67,7 @@ const Placements = () => {
 
         {/* Section header */}
         <div className="mb-5 sm:mb-10 reveal relative z-[1]">
-          <div className={`${eyebrow} !text-[#ffc107] before:!bg-[#ffc107]`}>Section 2 · Career Support</div>
+          <div className={`${eyebrow} !text-[#ffc107] before:!bg-[#ffc107]`}>Career Support</div>
           <h2 className={`${sectionTitle} text-white`}>
             Career Success <span className="text-[#ffc107]">From Classroom Learning to Career Opportunities</span>
           </h2>

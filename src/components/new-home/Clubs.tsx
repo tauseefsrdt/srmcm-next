@@ -136,7 +136,7 @@ const Clubs = () => {
         <div aria-hidden className="pointer-events-none absolute -bottom-20 left-[-8%] w-[440px] h-[440px] rounded-full bg-white/[0.06] blur-[120px]" />
 
         <div className="mb-5 sm:mb-14 reveal relative z-[1]">
-          <div className={`${eyebrow} !text-white before:!bg-white`}>Section 12 · Student Life</div>
+          <div className={`${eyebrow} !text-white before:!bg-white`}> Student Life</div>
           <h2 className={`${sectionTitle} !text-white`}>17+ Clubs &amp; Societies <span className="text-[#ffc107]">Find Your Tribe</span></h2>
           <p className={`${sectionDesc} !text-white/85 ${isExpanded ? "line-clamp-none" : "line-clamp-2 sm:line-clamp-none"}`}>
             Campus life at SRMCEM is vibrant, inclusive and full of opportunities to explore your interests. With 17+ technical, cultural, sports and professional clubs, students develop leadership, teamwork, creativity and communication skills alongside academics. Whether you're enrolled in B.Tech CSE (AKTU affiliated) or another engineering programme, you'll find countless opportunities to participate in hackathons, coding clubs, robotics teams, entrepreneurship cells, music, photography and cultural events.

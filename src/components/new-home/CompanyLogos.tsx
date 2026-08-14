@@ -180,7 +180,7 @@ const CompanyLogos = () => {
           {/* Section 4 */}
           <div className="mb-10 reveal">
             <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase mb-3 text-[#1B3A6F] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-[#C11E24]">
-              Section 4 · Corporate Recruitment
+              Corporate Recruitment
             </div>
             <h2 className={sectionTitle}>
               Companies That Hire Our Graduates <span className="text-[#C11E24]">From SRMCM to the Professional World</span>
@@ -228,9 +228,9 @@ const CompanyLogos = () => {
 
           {/* Section 5: Recruitment & Industry Connect */}
           <div className="mb-6 reveal">
-            <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase mb-2 text-[#1B3A6F] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-[#C11E24]">
+            {/* <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase mb-2 text-[#1B3A6F] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-[#C11E24]">
               Section 5
-            </div>
+            </div> */}
             <h3 className="font-serif font-black text-2xl text-[#0A1F3D] mb-2">
               Recruitment & <span className="text-[#C11E24]">Industry Connect</span>
             </h3>

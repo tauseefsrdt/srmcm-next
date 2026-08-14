@@ -93,7 +93,7 @@ const WorldStage = () => {
       <div className={`${section} `} id="achievements">
         {/* Heading */}
         <div className="mb-12 reveal">
-          <div className={`${eyebrow} before:!bg-[#C11E24]`}>Section 3 · Co-Curricular & Innovation</div>
+          <div className={`${eyebrow} before:!bg-[#C11E24]`}> Co-Curricular & Innovation</div>
           <h2 className={sectionTitle}>
             Beyond the Classroom <span className="text-[#C11E24]">Turning Talent Into Achievement</span>
           </h2>

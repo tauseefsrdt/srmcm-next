@@ -259,7 +259,7 @@ const AcademicExcellence = () => {
           </div>
 
           {/* ── Divider ── */}
-          <div className="flex items-center gap-3 sm:mb-5">
+          {/* <div className="flex items-center gap-3 sm:mb-5">
             <div className="flex-1 h-px bg-[linear-gradient(90deg,transparent,rgba(255,255,255,0.3))]" />
             <div className="flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-white/80 border border-[rgba(15,47,87,0.10)] shadow-sm">
               <span className="text-[11px]">🏅</span>
@@ -267,10 +267,10 @@ const AcademicExcellence = () => {
               <span className="text-[11px]">🏅</span>
             </div>
             <div className="flex-1 h-px bg-[linear-gradient(90deg,rgba(255,255,255,0.3),transparent)]" />
-          </div>
+          </div> */}
 
           {/* ── Toppers row — slider with arrows (arrows only show when > 4 toppers) ── */}
-          <div className="mt-4 px-1 xl:px-8 [&_.slick-track]:flex [&_.slick-slide]:h-auto [&_.slick-slide>div]:h-full">
+          {/* <div className="mt-4 px-1 xl:px-8 [&_.slick-track]:flex [&_.slick-slide]:h-auto [&_.slick-slide>div]:h-full">
             <Slider
               infinite={toppers.length > 4}
               speed={500}
@@ -291,7 +291,7 @@ const AcademicExcellence = () => {
                     <div
                       className={`group relative overflow-visible flex items-center gap-4 pl-24 pr-4 py-6 rounded-2xl border ${rc.cardBg} ${rc.cardBorder} ${rc.glow} transition-all duration-300 hover:-translate-y-1`}
                     >
-                      {/* Image */}
+                     
                       <img
                         src={t.img}
                         alt={t.name}
@@ -299,7 +299,7 @@ const AcademicExcellence = () => {
                         loading="lazy"
                       />
 
-                      {/* Info */}
+                  
                       <div className="ml-10">
                         <div
                           className={`inline-flex items-center font-bold text-[12px] text-[#C11E24]  uppercase rounded-full mb-1 `}
@@ -321,7 +321,7 @@ const AcademicExcellence = () => {
                 );
               })}
             </Slider>
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

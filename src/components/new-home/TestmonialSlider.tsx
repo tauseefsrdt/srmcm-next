@@ -78,7 +78,7 @@ const TestmonialSlider: React.FC = () => {
 
 
             <div className="mb-5 sm:mb-14 reveal">
-              <div className={`${eyebrow} before:!bg-[#C11E24]`}>Section 8 · In Their Words</div>
+              <div className={`${eyebrow} before:!bg-[#C11E24]`}> In Their Words</div>
               <h2 className={`${sectionTitle} text-ink`}>Alumni <span className="text-[#C11E24]">Testimonials</span></h2>
               <p className={`mt-3 sm:mt-[18px] ${sectionDesc} text-brand-gray `}>Hear from our graduates building careers across the globe — and read their full journeys.</p>
             </div>

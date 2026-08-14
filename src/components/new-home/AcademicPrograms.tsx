@@ -54,9 +54,9 @@ const AcademicPrograms: React.FC = () => {
       <div className={`${section} `}>
         <div className="w-full">
           <div className="mb-14 reveal" >
-            <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase mb-2 text-[#1B3A6F] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-[#C11E24]">
+            {/* <div className="inline-flex items-center gap-2.5 text-[11px] font-bold uppercase mb-2 text-[#1B3A6F] before:content-[''] before:block before:w-7 before:h-0.5 before:bg-[#C11E24]">
               Section 6
-            </div>
+            </div> */}
             <h2 className={`${sectionTitle} text-ink`}>Our <span className="text-[#C11E24]">Courses</span> </h2>
           </div>
 
