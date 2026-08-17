@@ -29,7 +29,7 @@ const cards: { video: string; title: string; desc: string; tag: string }[] = [
   {
     video: placementStory,
     title: 'SRMCM Placement Success Stories',
-    desc: 'Discover how SRMCEM students transformed their careers through quality education, industry exposure, and successful placements at leading national and global organizations.',
+    desc: 'Discover how SRMCM students transformed their careers through quality education, industry exposure, and successful placements at leading national and global organizations.',
     tag: 'SRMCM PLACEMENTS',
   },
 ];

@@ -18,7 +18,7 @@ export const footerData = {
     address: "Tiwariganj, Faizabad Road, Lucknow (UP) - 226028",
     phone1: "757-000-3074 , 983-901-0407",
     // phone2: "983-901-0407",
-    email: "admissions@srmcem.ac.in",
+    email: "admissions@srmcm.ac.in",
   },
   otherLinks: [
     {

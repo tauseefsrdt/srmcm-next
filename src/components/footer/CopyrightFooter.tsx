@@ -6,7 +6,7 @@ const CopyrightFooter: React.FC = () => {
     <div className="w-full bg-[#102a43] py-[15px]">
       <div className={`${Classes["container"]}`}>
         <div className="flex justify-between gap-x-3 gap-y-3 flex-wrap">
-          <p className="text-sm text-white">Copyright © SRMCEM 2022. All right reserved.</p>
+          <p className="text-sm text-white">Copyright © SRMCM 2022. All right reserved.</p>
           <ul className="text-white text-sm flex gap-x-5">
             <li>
               <Link href={"/privacy-policy"}>Privacy Policy</Link>
