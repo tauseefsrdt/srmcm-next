@@ -5,10 +5,10 @@ export const approvals = [
     title: "AICTE Approved",
     image: "/aicte-approved-Cc5kd9Bh-compressed.webp",
   },
-  {
-    title: "NBA Accredited",
-    image: "/nba-accredited-PLq4iGgv-compressed.webp",
-  },
+  // {
+  //   title: "NBA Accredited",
+  //   image: "/nba-accredited-PLq4iGgv-compressed.webp",
+  // },
   {
     title: "Affiliated To AKTU",
     image: "/aktu-affiliated-C4ZSXhhj-compressed.webp",

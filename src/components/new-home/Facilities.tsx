@@ -75,7 +75,7 @@ const Facilities = () => {
       <div className={`${sectionHeadCenter} reveal`}>
         <div className={eyebrowCenter}>Campus Infrastructure</div>
         <h2 className={sectionTitle}>World-Class Facilities on 100 Acres</h2>
-        <p className="mt-[18px] text-base leading-[1.85] text-brand-gray">A modern campus designed for learning, research and student life — built to support the holistic growth of every student.</p>
+        <p className="mt-[18px] text-base leading-[1.85] text-brand-gray">SRMCM offers a modern learning environment designed to support academic excellence and holistic development. From smart classrooms, digital learning resources and well-equipped management labs to a digital library, Wi-Fi-enabled campus, hostels, sports facilities and dedicated spaces for student activities, every facility is designed to enhance practical learning. Students pursuing Management and Commerce programmes in Lucknow gain access to industry-oriented learning and quality infrastructure, creating a well-rounded environment for building business knowledge, professional skills and future-ready careers.</p>
       </div>
 
       {/* Slider for Mobile (hidden on desktop/tablet) */}

@@ -35,7 +35,7 @@ const Home = () => {
       <GovtPlacements />
       <CompanyLogos />
       <AcademicPrograms />
-      <IEEE />
+      {/* <IEEE /> */}
       <News />
       <TestmonialSlider />
       <CampusInfrastructure />
