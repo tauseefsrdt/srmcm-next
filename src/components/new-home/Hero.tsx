@@ -432,7 +432,7 @@ const Hero = () => {
                       className="mt-0.5 accent-navy-mid w-3.5 h-3.5 shrink-0"
                     />
                     <span>
-                      I authorise SRMCEM Group representatives to Call, SMS,
+                      I authorise SRMCM Group representatives to Call, SMS,
                       Email or WhatsApp me about the programs offered.
                     </span>
                   </label>

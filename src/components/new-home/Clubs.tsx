@@ -139,7 +139,8 @@ const Clubs = () => {
           <div className={`${eyebrow} !text-white before:!bg-white`}> Student Life</div>
           <h2 className={`${sectionTitle} !text-white`}>17+ Clubs &amp; Societies <span className="text-[#ffc107]">Find Your Tribe</span></h2>
           <p className={`${sectionDesc} !text-white/85 ${isExpanded ? "line-clamp-none" : "line-clamp-2 sm:line-clamp-none"}`}>
-Campus life at SRMCM is vibrant, inclusive and full of opportunities to explore your interests. With 17+ technical, cultural, sports and professional clubs, students develop leadership, teamwork, creativity and communication skills alongside academics. Whether you're enrolled in a Management programme or another programme, you'll find countless opportunities to participate in entrepreneurship activities, management clubs, business competitions, leadership initiatives, music, photography and cultural events.          </p>
+Campus life at SRMCM is vibrant, inclusive and full of opportunities to explore your interests. With 17+ technical, cultural, sports and professional clubs, students develop leadership, teamwork, creativity and communication skills alongside academics. Whether you're enrolled in a Management programme or another programme, you'll find countless opportunities to participate in entrepreneurship activities, management clubs, business competitions, leadership initiatives, music, photography and cultural events.
+  </p>
           <button
             onClick={() => setIsExpanded(!isExpanded)}
             className="text-[#ffc107] text-sm mt-1 sm:hidden"

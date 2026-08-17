@@ -14,15 +14,15 @@ import { feeStructureData } from "../../data/FeeStructureData";
 const faqs = [
   {
     q: "Which is the best AKTU College in Lucknow for B.Tech Data Science?",
-    a: "SRMCEM is among the leading AKTU-affiliated colleges in Lucknow offering B.Tech in Computer Science & Engineering (Data Science) with an industry-oriented curriculum, experienced faculty, modern laboratories, and project-based learning.",
+    a: "SRMCM is among the leading AKTU-affiliated colleges in Lucknow offering B.Tech in Computer Science & Engineering (Data Science) with an industry-oriented curriculum, experienced faculty, modern laboratories, and project-based learning.",
   },
   {
     q: "What is the scope of Data Science after B.Tech from an AKTU college?",
     a: "Data Science graduates can pursue careers as Data Scientists, Data Analysts, Machine Learning Engineers, Business Intelligence Analysts, AI Engineers, and Data Engineers across IT, healthcare, banking, finance, and e-commerce industries.",
   },
   {
-    q: "Does SRMCEM follow the latest AKTU syllabus for Data Science?",
-    a: "Yes. The B.Tech CSE (Data Science) program at SRMCEM follows the latest AKTU curriculum while incorporating practical projects, coding exercises, industry exposure, and emerging technologies.",
+    q: "Does SRMCM follow the latest AKTU syllabus for Data Science?",
+    a: "Yes. The B.Tech CSE (Data Science) program at SRMCM follows the latest AKTU curriculum while incorporating practical projects, coding exercises, industry exposure, and emerging technologies.",
   },
   {
     q: "What programming languages are taught in Data Science?",
@@ -38,10 +38,10 @@ const faqs = [
   },
   {
     q: "Can I get admission to Data Science through UPTAC counselling?",
-    a: "Yes. Admission to B.Tech CSE (Data Science) at SRMCEM is available through UPTAC counselling as per AKTU admission guidelines.",
+    a: "Yes. Admission to B.Tech CSE (Data Science) at SRMCM is available through UPTAC counselling as per AKTU admission guidelines.",
   },
   {
-    q: "Does SRMCEM provide practical learning in Data Science?",
+    q: "Does SRMCM provide practical learning in Data Science?",
     a: "Yes. Students work on live datasets, coding assignments, mini projects, internships, hackathons, and industry-oriented case studies to gain hands-on experience.",
   },
   {
@@ -49,8 +49,8 @@ const faqs = [
     a: "Students should build strong skills in programming, mathematics, statistics, machine learning, problem-solving, communication, and data visualization.",
   },
   {
-    q: "Why choose SRMCEM for Data Science in Lucknow?",
-    a: "SRMCEM combines the AKTU curriculum with experienced faculty, modern computing laboratories, industry interactions, technical workshops, and placement support to prepare students for data-driven careers.",
+    q: "Why choose SRMCM for Data Science in Lucknow?",
+    a: "SRMCM combines the AKTU curriculum with experienced faculty, modern computing laboratories, industry interactions, technical workshops, and placement support to prepare students for data-driven careers.",
   },
 ];
 const DataSceince: React.FC = () => {

@@ -14,7 +14,7 @@ import { feeStructureData } from "../../../data/FeeStructureData";
 const faqs = [
   {
     q: "Which is the best AKTU College in Lucknow for BCA and MCA?",
-    a: "SRMCEM offers industry-oriented Computer Application programs with modern computer laboratories, experienced faculty, and placement support.",
+    a: "SRMCM offers industry-oriented Computer Application programs with modern computer laboratories, experienced faculty, and placement support.",
   },
   {
     q: "Does the Computer Application department follow the AKTU syllabus?",
@@ -33,7 +33,7 @@ const faqs = [
     a: "Yes. MCA is one of the most popular higher education options after completing BCA.",
   },
   {
-    q: "Does SRMCEM provide coding training?",
+    q: "Does SRMCM provide coding training?",
     a: "Yes. Students participate in coding competitions, workshops, hackathons, and live software projects.",
   },
   {
@@ -49,7 +49,7 @@ const faqs = [
     a: "Yes. MCA admissions follow AKTU admission guidelines and applicable counselling procedures.",
   },
   {
-    q: "Why choose SRMCEM for Computer Applications?",
+    q: "Why choose SRMCM for Computer Applications?",
     a: "Students gain industry-relevant skills through practical learning, experienced faculty, modern labs, and placement support.",
   },
 ];

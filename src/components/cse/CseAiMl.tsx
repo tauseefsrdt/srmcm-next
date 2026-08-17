@@ -14,14 +14,14 @@ import { feeStructureData } from "../../data/FeeStructureData";
 const faqs = [
   {
     q: "Which is the best AKTU College in Lucknow for CSE AI & ML?",
-    a: "SRMCEM offers an industry-oriented CSE (Artificial Intelligence & Machine Learning) program with the AKTU curriculum, experienced faculty, coding culture, and placement assistance.",
+    a: "SRMCM offers an industry-oriented CSE (Artificial Intelligence & Machine Learning) program with the AKTU curriculum, experienced faculty, coding culture, and placement assistance.",
   },
   {
     q: "What is the scope of AI and Machine Learning after B.Tech?",
     a: "Graduates can become AI Engineers, Machine Learning Engineers, Data Scientists, NLP Engineers, Computer Vision Engineers, and AI Researchers.",
   },
   {
-    q: "Does SRMCEM follow the AKTU AI & ML syllabus?",
+    q: "Does SRMCM follow the AKTU AI & ML syllabus?",
     a: "Yes. The department follows the latest AKTU curriculum while providing hands-on learning through projects, coding, and emerging technologies.",
   },
   {
@@ -45,12 +45,12 @@ const faqs = [
     a: "Yes. AI and Machine Learning professionals are among the fastest-growing technology careers with increasing demand across IT, healthcare, banking, manufacturing, and e-commerce.",
   },
   {
-    q: "Does SRMCEM provide coding and industry exposure for AI & ML students?",
+    q: "Does SRMCM provide coding and industry exposure for AI & ML students?",
     a: "Yes. Students participate in coding competitions, technical workshops, hackathons, industry interactions, internships, and live projects.",
   },
   {
     q: "Why choose AI & ML at an AKTU-affiliated college in Lucknow?",
-    a: "Choosing SRMCEM allows students to study an AKTU-approved curriculum while gaining practical exposure, industry-oriented skills, and placement opportunities in emerging technologies.",
+    a: "Choosing SRMCM allows students to study an AKTU-approved curriculum while gaining practical exposure, industry-oriented skills, and placement opportunities in emerging technologies.",
   },
 ];
 const CseAiMl: React.FC = () => {

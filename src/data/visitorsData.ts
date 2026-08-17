@@ -26,7 +26,7 @@ export const gridImgData = {
         img: boy,
         name: "Dr. Upendra Kumar, Associate Dean Student Welfare, AKTU",
         date: "12.11.2024",
-        message: "Wonderful, well organized and managed state level fest of AKTU at SRMCEM, Lucknow.",
+        message: "Wonderful, well organized and managed state level fest of AKTU at SRMCM, Lucknow.",
       },
       {
         id: 55,
@@ -48,7 +48,7 @@ export const gridImgData = {
         img: boy,
         name: "Shri Chandra Gupt Shukla, Founder Member Kabaddi Association UP & Chief Patron Amateur Kabaddi Federation of India",
         date: "12.11.2024",
-        message: "AKTU State Level Sports Fest organized by SRMCEM is going on in a very nice way. My best wishes are with the Institute for continued growth.",
+        message: "AKTU State Level Sports Fest organized by SRMCM is going on in a very nice way. My best wishes are with the Institute for continued growth.",
       },
       {
         id: 58,
@@ -56,14 +56,14 @@ export const gridImgData = {
         name: "Dr. O.P. Singh, Dean Student Welfare (DSW), AKTU, Lucknow",
         date: "13.11.2024",
         message:
-          "I appreciate the management and Director of SRMCEM for organizing the Dr. Abdul Kalam Inter-Technical University Sports Fest 2024-25 in a well planned manner. I extend my gratitude to all team members involved.",
+          "I appreciate the management and Director of SRMCM for organizing the Dr. Abdul Kalam Inter-Technical University Sports Fest 2024-25 in a well planned manner. I extend my gratitude to all team members involved.",
       },
       {
         id: 59,
         img: boy,
         name: "Prof. J.P. Pandey, Vice Chancellor, Dr. APJ Abdul Kalam Technical University, Lucknow",
         date: "13.11.2024",
-        message: "Congratulations to the entire SRMCEM family for taking the Institution to new heights. Best wishes for national and global recognition.",
+        message: "Congratulations to the entire SRMCM family for taking the Institution to new heights. Best wishes for national and global recognition.",
       },
       {
         id: 60,
@@ -84,7 +84,7 @@ export const gridImgData = {
         img: boy,
         name: "Mr. Anupam Shukla, IAS, Director UPNEDA, Department of Energy",
         date: "29.11.2024",
-        message: "It is a pleasure to visit SRMCEM. UPNEDA is committed to helping academics and institutional growth.",
+        message: "It is a pleasure to visit SRMCM. UPNEDA is committed to helping academics and institutional growth.",
       },
       {
         id: 63,
@@ -147,14 +147,14 @@ export const gridImgData = {
         img: boy,
         name: "Mr. Rajendra Kalra, Associate Consultant, TCS, Lucknow",
         date: "07.12.2024",
-        message: "SRMCEM has always been a pleasure to visit. Faculty is hardworking and students are sincere and dedicated.",
+        message: "SRMCM has always been a pleasure to visit. Faculty is hardworking and students are sincere and dedicated.",
       },
       {
         id: 72,
         img: boy,
         name: "Prof. Ashiv Shah, COO & Head CORF",
         date: "12.12.2024",
-        message: "SRMCEM has a very strong alumni network and excellent initiatives for innovation and creativity.",
+        message: "SRMCM has a very strong alumni network and excellent initiatives for innovation and creativity.",
       },
       {
         id: 73,
@@ -284,7 +284,7 @@ export const gridImgData = {
         img: boy,
         name: "Mr. Ayush Mishra, HR, Tata Consultancy Services (TCS)",
         date: "01.05.2025",
-        message: "Excellent support from SRMCEM management and T&P Cell for campus placement drives. Venue and infrastructure are suitable for large scale drives.",
+        message: "Excellent support from SRMCM management and T&P Cell for campus placement drives. Venue and infrastructure are suitable for large scale drives.",
       },
       {
         id: 64,
@@ -319,7 +319,7 @@ export const gridImgData = {
         img: boy,
         name: "Mr. Sandeep Joshi, Region Head Academic Alliance Group, TCS",
         date: "10.07.2025",
-        message: "Good to be back at SRMCEM. A reputed College and looking forward to many more visits.",
+        message: "Good to be back at SRMCM. A reputed College and looking forward to many more visits.",
       },
       {
         id: 69,
@@ -347,7 +347,7 @@ export const gridImgData = {
         img: boy,
         name: "Ms. Swastika Tripathi, Lieutenant, Indian Army",
         date: "12.09.2025",
-        message: "SRMCEM played a vital role in my Armed Forces journey. Faculty support was invaluable. Forever grateful.",
+        message: "SRMCM played a vital role in my Armed Forces journey. Faculty support was invaluable. Forever grateful.",
       },
       {
         id: 73,
@@ -368,14 +368,14 @@ export const gridImgData = {
         img: boy,
         name: "Mr. Prateek Singh, Technical Officer ‘A’, DRDO",
         date: "24.10.2025",
-        message: "The level of study in SRMCEM matches the best Institutes in the country. Faculty has excellent domain knowledge.",
+        message: "The level of study in SRMCM matches the best Institutes in the country. Faculty has excellent domain knowledge.",
       },
       {
         id: 76,
         img: boy,
         name: "Mr. Chandra Shekhar Varma, Head PR & Communication, Amity University",
         date: "03.11.2025",
-        message: "Enjoyed being at SRMCEM. Warm faculty, enthusiastic students and great leadership. Would love to visit again.",
+        message: "Enjoyed being at SRMCM. Warm faculty, enthusiastic students and great leadership. Would love to visit again.",
       },
       {
         id: 77,
@@ -403,7 +403,7 @@ export const gridImgData = {
         img: boy,
         name: "Dr. Dheeraj Mehrotra, Adani Gems Education, Mumbai",
         date: "11.11.2025",
-        message: "Always a delight to visit SRMCEM and witness work in action. God bless the team.",
+        message: "Always a delight to visit SRMCM and witness work in action. God bless the team.",
       },
       {
         id: 81,
@@ -495,7 +495,7 @@ export const gridImgData = {
         img: visitorsImg8,
         name: "Mr. Vikas Gupta, Sr. Manager, TCS",
         date: "21.06.2024",
-        message: "It is a pleasure visiting SRMCEM College. Good support from the faculty & placement team. Thank you.",
+        message: "It is a pleasure visiting SRMCM College. Good support from the faculty & placement team. Thank you.",
       },
       {
         id: 9,
@@ -526,7 +526,7 @@ export const gridImgData = {
         name: "Maj. Genl. Vikram Kumar, ADG, NCC, NCC Directorate (U.P.)",
         date: "16.07.2024",
         message:
-          "We are indeed grateful to SRMCEM Institute and its staff for extending such enthusiastic and holistic support to NCC for the conduct of CATC 220, wherein 504 NCC Cadets are undergoing training. The quality infrastructural support provided is highly appreciated and will go a long way in grooming the Nation's youth.",
+          "We are indeed grateful to SRMCM Institute and its staff for extending such enthusiastic and holistic support to NCC for the conduct of CATC 220, wherein 504 NCC Cadets are undergoing training. The quality infrastructural support provided is highly appreciated and will go a long way in grooming the Nation's youth.",
       },
       {
         id: 13,
@@ -542,14 +542,14 @@ export const gridImgData = {
         name: "Ms. Sabhyata Singh, Bronze Medalist (AKTU) in B.Tech Computer Science",
         date: "24.08.2024",
         message:
-          "I am truly honored to have brought the Bronze Medal in B.Tech Computer Science. This accomplishment is not just a testament to my hard work but also a reflection of the support from my teachers and friends. If you have the courage to dream and work hard, your efforts will pay off. Thank you SRMCEM for the supportive atmosphere.",
+          "I am truly honored to have brought the Bronze Medal in B.Tech Computer Science. This accomplishment is not just a testament to my hard work but also a reflection of the support from my teachers and friends. If you have the courage to dream and work hard, your efforts will pay off. Thank you SRMCM for the supportive atmosphere.",
       },
       {
         id: 15,
         img: visitorsImg15,
         name: "Ms. Pooja Singh, GM-HR, Anand Motor Agency Ltd.",
         date: "13.09.2024",
-        message: "Feeling blessed to be a student of SRMCEM. This institute has made us self-disciplined, diligent & ambitious, ready to take any challenge in professional life.",
+        message: "Feeling blessed to be a student of SRMCM. This institute has made us self-disciplined, diligent & ambitious, ready to take any challenge in professional life.",
       },
       {
         id: 16,
@@ -557,7 +557,7 @@ export const gridImgData = {
         name: "Mr. Anil Singh, Sub-Inspector, UP Police",
         date: "19.09.2024",
         message:
-          "SRMCEM has always shaped me to work towards academics, humanity, and serving society. The faculty, especially our HoD Dr. Indu Prabha Ma’am and Dr. Vikrant Bhateja Sir, helped me shape my career. Shri Ramswaroop is like an academic temple of knowledge for me.",
+          "SRMCM has always shaped me to work towards academics, humanity, and serving society. The faculty, especially our HoD Dr. Indu Prabha Ma’am and Dr. Vikrant Bhateja Sir, helped me shape my career. Shri Ramswaroop is like an academic temple of knowledge for me.",
       },
       // =======================================================
       {
@@ -583,7 +583,7 @@ export const gridImgData = {
         name: "Mr. Lalit Kumar Tiwari, District Youth Welfare & PRO Officer (PCS) Govt. of U.P.",
         date: "18.10.2024",
         message:
-          "The abilities which one posses naturally are nurtured and groomed here at this College very efficiently & diligently. The memories I shared during my College days are always refreshing and everlasting. I thank all my faculties and staff of SRMCEM for their enduring efforts. Many wishes for this Silver Jubilee and many more to come. Thank you.",
+          "The abilities which one posses naturally are nurtured and groomed here at this College very efficiently & diligently. The memories I shared during my College days are always refreshing and everlasting. I thank all my faculties and staff of SRMCM for their enduring efforts. Many wishes for this Silver Jubilee and many more to come. Thank you.",
       },
       {
         id: 21,
@@ -599,14 +599,14 @@ export const gridImgData = {
         name: "Mr. Aftab Alam, AUP & Content Director, Radio Mirchi",
         date: "18.10.2022",
         message:
-          "It was an amazing experience for me going through the memory lane. I enjoyed going on the stage & hosting the event made me feel so good that its beyond any happiness! Never felt like I am away. I would like to wish all the best to the entire family of SRMCEM. Keep signing & keep grooming.",
+          "It was an amazing experience for me going through the memory lane. I enjoyed going on the stage & hosting the event made me feel so good that its beyond any happiness! Never felt like I am away. I would like to wish all the best to the entire family of SRMCM. Keep signing & keep grooming.",
       },
       {
         id: 23,
         img: boy,
         name: "Dr. Prabhakar Tiwari, Associate Professor, MMMUT, Gorakhpur",
         date: "21.10.2024",
-        message: "It was my privilege to visit this Institute. This Institute has a great future and big legacy. I wish all the best to the future Engineers of SRMCEM.",
+        message: "It was my privilege to visit this Institute. This Institute has a great future and big legacy. I wish all the best to the future Engineers of SRMCM.",
       },
       {
         id: 24,
@@ -638,7 +638,7 @@ export const gridImgData = {
         name: "Dr. Abhishek Upadhyay, Assistant Professor UPSIFS",
         date: "07.11.2024",
         message:
-          "Dean SRMCEM, Robotics Team & Director Sir, I would like to express my heartfelt gratitude for ongoing such an enlightening & well structured robotics prayers. The workshop provided invaluable knowledge, hands-on experiences on inspiring environment for us to explore the fascinating world of robotics. Thank you once again for your commitment to fastening innovation & learning. It was an honor to be a part of this program. Sincerely, Dr. Abhishek Upadhyay.",
+          "Dean SRMCM, Robotics Team & Director Sir, I would like to express my heartfelt gratitude for ongoing such an enlightening & well structured robotics prayers. The workshop provided invaluable knowledge, hands-on experiences on inspiring environment for us to explore the fascinating world of robotics. Thank you once again for your commitment to fastening innovation & learning. It was an honor to be a part of this program. Sincerely, Dr. Abhishek Upadhyay.",
       },
       {
         id: 28,
@@ -646,7 +646,7 @@ export const gridImgData = {
         name: "Mr. Ravi Gupta, Aeromodelling Instructor National Cadet Corp.",
         date: "07.11.2024",
         message:
-          "Such a wonderful organization, students of the College are highly motivated towards Aviation and Robotics. The plying of FPV drone was amazing. Great Honor been awarded by SRMCEM College. Thanks and wishing all the best compliments to our students and staff.",
+          "Such a wonderful organization, students of the College are highly motivated towards Aviation and Robotics. The plying of FPV drone was amazing. Great Honor been awarded by SRMCM College. Thanks and wishing all the best compliments to our students and staff.",
       },
       {
         id: 29,

@@ -14,14 +14,14 @@ import { feeStructureData } from "../../data/FeeStructureData";
 const faqs = [
   {
     q: "Which is the best AKTU College in Lucknow for B.Tech IoT?",
-    a: "SRMCEM offers a future-ready B.Tech CSE (Internet of Things) program affiliated with AKTU, focusing on smart devices, embedded systems, cloud computing, automation, and real-world IoT applications.",
+    a: "SRMCM offers a future-ready B.Tech CSE (Internet of Things) program affiliated with AKTU, focusing on smart devices, embedded systems, cloud computing, automation, and real-world IoT applications.",
   },
   {
     q: "What is Internet of Things (IoT) in B.Tech?",
     a: "Internet of Things (IoT) is a specialized engineering program that teaches students to develop smart connected devices, sensors, embedded systems, cloud platforms, and intelligent automation solutions.",
   },
   {
-    q: "Does the IoT program at SRMCEM follow the AKTU syllabus?",
+    q: "Does the IoT program at SRMCM follow the AKTU syllabus?",
     a: "Yes. The IoT program follows the latest AKTU curriculum while offering project-based learning, practical laboratories, workshops, and industry exposure.",
   },
   {
@@ -37,7 +37,7 @@ const faqs = [
     a: "Students learn Embedded Systems, Sensors, Raspberry Pi, Arduino, Cloud Computing, Wireless Communication, Python, Artificial Intelligence, and Data Analytics.",
   },
   {
-    q: "Does SRMCEM provide hands-on IoT projects?",
+    q: "Does SRMCM provide hands-on IoT projects?",
     a: "Yes. Students develop smart applications through practical laboratories, industry projects, innovation activities, technical workshops, and internships.",
   },
   {
@@ -49,8 +49,8 @@ const faqs = [
     a: "IoT is ideal for students interested in connected technologies, automation, embedded systems, AI integration, and smart infrastructure while retaining core computer science concepts.",
   },
   {
-    q: "Why choose SRMCEM for IoT engineering?",
-    a: "SRMCEM offers an AKTU-approved curriculum, experienced faculty, modern laboratories, practical exposure, and industry-focused learning that prepares students for careers in emerging technologies.",
+    q: "Why choose SRMCM for IoT engineering?",
+    a: "SRMCM offers an AKTU-approved curriculum, experienced faculty, modern laboratories, practical exposure, and industry-focused learning that prepares students for careers in emerging technologies.",
   },
 ];
 

@@ -3,7 +3,7 @@ import { customeOverViewType } from "../types/home-data-type";
 export const PlacementOverviewData: customeOverViewType = {
   heading: "Placement Overview",
   content:
-    "At SRMCEM, we turn dreams into successful careers. Central to this mission is our proactive Placement Cell Team, a dedicated group of students and professionals focused on preparing graduating SRMCEM students with the skills, expertise, and confidence they need to thrive in a competitive job market. With a vast network of industry connections and recruiters, our proven success in placing students in top-tier companies speaks for itself, providing a seamless path to success from day one.",
+    "At SRMCEM, we turn dreams into successful careers. Central to this mission is our proactive Placement Cell Team, a dedicated group of students and professionals focused on preparing graduating SRMCM students with the skills, expertise, and confidence they need to thrive in a competitive job market. With a vast network of industry connections and recruiters, our proven success in placing students in top-tier companies speaks for itself, providing a seamless path to success from day one.",
 };
 
 export const MembershipOverviewData: customeOverViewType = {
@@ -15,19 +15,19 @@ export const MembershipOverviewData: customeOverViewType = {
 export const AchievementsOverviewData: customeOverViewType = {
   heading: "Merit Holders",
   content:
-    "It’s a matter of great honour for SRMCEM family that its students figure in the merit list and the medal tally of Dr. APJ Abdul Kalam Technical University, Lucknow every year. The meritorious students are felicitated along with their proud parents in a glittering ceremony attended by HR delegates of various industries, faculty members and students of SRMCEM. College confers various academic excellence awards upon its meritorious students. Shri Ramswaroop Memorial Award is given for AKTU merit holders which amounts to Rs 1 lac to the Gold Medalists, Rs 50,000 to the Silver Medalists, Rs 25,000 to the Bronze Medalists and Rs 15,000 for other merit position holders. Smt. Nirmala Agarwal Memorial Award is also given in various categories for the college rank holders.",
+    "It’s a matter of great honour for SRMCM family that its students figure in the merit list and the medal tally of Dr. APJ Abdul Kalam Technical University, Lucknow every year. The meritorious students are felicitated along with their proud parents in a glittering ceremony attended by HR delegates of various industries, faculty members and students of SRMCEM. College confers various academic excellence awards upon its meritorious students. Shri Ramswaroop Memorial Award is given for AKTU merit holders which amounts to Rs 1 lac to the Gold Medalists, Rs 50,000 to the Silver Medalists, Rs 25,000 to the Bronze Medalists and Rs 15,000 for other merit position holders. Smt. Nirmala Agarwal Memorial Award is also given in various categories for the college rank holders.",
 };
 
 export const CampusTourData: customeOverViewType = {
   heading: "Campus Tour",
   content:
-    "SRMCEM boasts a vibrant campus equipped with state-of-the-art facilities, fostering innovation and holistic development. From modern classrooms to lush green spaces, it’s a hub for learning, collaboration, and growth.",
+    "SRMCM boasts a vibrant campus equipped with state-of-the-art facilities, fostering innovation and holistic development. From modern classrooms to lush green spaces, it’s a hub for learning, collaboration, and growth.",
 };
 
 export const academicCalendarsData: customeOverViewType = {
   heading: "Academic Calendar and Activity Planner",
   content:
-    "At Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), academics form the cornerstone of our commitment to excellence. We offer a dynamic blend of technical, professional, and interdisciplinary programs designed to nurture innovation, critical thinking, and lifelong learning. Our curriculum is continuously updated to meet global standards, integrating cutting-edge research, industry exposure, and experiential learning. Supported by highly qualified faculty and state-of-the-art infrastructure, SRMCEM ensures a rigorous academic environment that prepares students to become responsible leaders, entrepreneurs, and global citizens. We believe in empowering minds and transforming lives through quality education and holistic development.",
+    "At Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), academics form the cornerstone of our commitment to excellence. We offer a dynamic blend of technical, professional, and interdisciplinary programs designed to nurture innovation, critical thinking, and lifelong learning. Our curriculum is continuously updated to meet global standards, integrating cutting-edge research, industry exposure, and experiential learning. Supported by highly qualified faculty and state-of-the-art infrastructure, SRMCM ensures a rigorous academic environment that prepares students to become responsible leaders, entrepreneurs, and global citizens. We believe in empowering minds and transforming lives through quality education and holistic development.",
 };
 
 export const academicsData: customeOverViewType = {
@@ -39,19 +39,19 @@ export const academicsData: customeOverViewType = {
 export const centralLibraryData: customeOverViewType = {
   heading: "Central Library",
   content:
-    "The soul of an academic institution and required stop on campus tours, the library is the physical manifestation of the core values and activities of academic life. The a state- of-the-art fully Air-conditioned and Wi-Fi enabled Library system of SRMCEM consists of a Central Library and 03 Branch Library which collectively support the teaching, research and extension programs of the college. In addition to this the Institute has 13 departmental Libraries and 02 Hostel Libraries for reference purpose.",
+    "The soul of an academic institution and required stop on campus tours, the library is the physical manifestation of the core values and activities of academic life. The a state- of-the-art fully Air-conditioned and Wi-Fi enabled Library system of SRMCM consists of a Central Library and 03 Branch Library which collectively support the teaching, research and extension programs of the college. In addition to this the Institute has 13 departmental Libraries and 02 Hostel Libraries for reference purpose.",
 };
 
 export const facilitiesData: customeOverViewType = {
   heading: "Facilities",
   content:
-    "SRMCEM state-of-the-art campus is designed to foster academic excellence, personal growth, and community engagement. From contemporary research facilities to vibrant student spaces, we provide a dynamic environment to support your educational journey.From modern classrooms equipped with the latest technology, extensive libraries for comprehensive study, to collaborative spaces that encourage creativity – SRMCEM unlocks a million possibilities. Our world-class laboratories, on-campus food joints, and sports facilities offer a holistic blend of academic and extracurricular pursuits. Join us in a campus where you not just learn, but connect, explore, and thrive.",
+    "SRMCM state-of-the-art campus is designed to foster academic excellence, personal growth, and community engagement. From contemporary research facilities to vibrant student spaces, we provide a dynamic environment to support your educational journey.From modern classrooms equipped with the latest technology, extensive libraries for comprehensive study, to collaborative spaces that encourage creativity – SRMCM unlocks a million possibilities. Our world-class laboratories, on-campus food joints, and sports facilities offer a holistic blend of academic and extracurricular pursuits. Join us in a campus where you not just learn, but connect, explore, and thrive.",
 };
 
 export const MessageOverviewData: customeOverViewType = {
   heading: "Leaders Vision",
   content:
-    "Established in 1998 by distinguished alumni and Gold Medalists from IIT Kanpur, SRMCEM embarked on an extraordinary journey. Our innovative leadership team sought to develop a globally esteemed institution that not only delivers knowledge but also promotes ethical values and encourages social and environmental consciousness.",
+    "Established in 1998 by distinguished alumni and Gold Medalists from IIT Kanpur, SRMCM embarked on an extraordinary journey. Our innovative leadership team sought to develop a globally esteemed institution that not only delivers knowledge but also promotes ethical values and encourages social and environmental consciousness.",
 };
 
 export const CareerOverviewData: customeOverViewType = {
@@ -63,42 +63,42 @@ export const CareerOverviewData: customeOverViewType = {
 export const NoticeOverviewData: customeOverViewType = {
   heading: "Notice",
   content:
-    "Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM) understands the importance of clear, timely communication in keeping its academic community well-informed. University notices play a key role in updating students, faculty, and staff about academic schedules, exams, campus events, admissions, and administrative updates, ensuring transparency and responsiveness. Whether posted on physical notice boards or shared digitally through the college portal and emails, SRMCEM uses these notices to keep everyone informed and engaged. By regularly updating these communication channels, the college ensures that its community stays ahead of deadlines and actively participates in academic and extracurricular activities, contributing to the smooth functioning of the campus.",
+    "Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM) understands the importance of clear, timely communication in keeping its academic community well-informed. University notices play a key role in updating students, faculty, and staff about academic schedules, exams, campus events, admissions, and administrative updates, ensuring transparency and responsiveness. Whether posted on physical notice boards or shared digitally through the college portal and emails, SRMCM uses these notices to keep everyone informed and engaged. By regularly updating these communication channels, the college ensures that its community stays ahead of deadlines and actively participates in academic and extracurricular activities, contributing to the smooth functioning of the campus.",
 };
 
 export const StudentCouncileData: customeOverViewType = {
   heading: "Student Council",
   content:
-    "The Student Council of SRMCEM meets the college administration and the management once in a semester to give feedback on academics and all other student related campus activities. Council meeting provides an efficient platform for the speedy readdress of student grievances. The input given by the students are incorporated in the college system to keep it live, functional and student centered.",
+    "The Student Council of SRMCM meets the college administration and the management once in a semester to give feedback on academics and all other student related campus activities. Council meeting provides an efficient platform for the speedy readdress of student grievances. The input given by the students are incorporated in the college system to keep it live, functional and student centered.",
 };
 export const AdmissionDashboardData: customeOverViewType = {
   heading: "UPTAC-2025",
   content:
-    "SRMCEM emphasizes sustained quality assurance to foster a culture of continuous improvement at both institutional and disciplinary levels. An institution-wide quality management system forms the backbone for external quality assurance, such as accreditation.",
+    "SRMCM emphasizes sustained quality assurance to foster a culture of continuous improvement at both institutional and disciplinary levels. An institution-wide quality management system forms the backbone for external quality assurance, such as accreditation.",
 };
 
 export const OutreachActivition: customeOverViewType = {
   heading: "Outreach Activations",
   content:
-    "SRMCEM’s CSR initiatives aim to build strong connections with the community. Located amidst the villages of Lucknow, Uttar Pradesh, CSR activities have been a core focus since the institute’s establishment. Recognizing the need to uplift rural communities, SRMCEM has adopted five nearby villages. Through education and awareness, it strives to inspire behavioral change and promote the use of science and technology for sustainable development.",
+    "SRMCEM’s CSR initiatives aim to build strong connections with the community. Located amidst the villages of Lucknow, Uttar Pradesh, CSR activities have been a core focus since the institute’s establishment. Recognizing the need to uplift rural communities, SRMCM has adopted five nearby villages. Through education and awareness, it strives to inspire behavioral change and promote the use of science and technology for sustainable development.",
 };
 
 export const HonoringBravehearts: customeOverViewType = {
   heading: "Honoring Bravehearts",
   content:
-    "SRMCEM has a unique tradition of honouring our bravehearts on every 15 August and 26 January. This inspires students and instils fortitude in them to act for the nation. Our jawans can never be given back for what they do for the nation, nevertheless giving honour to them gives us a great satisfaction.",
+    "SRMCM has a unique tradition of honouring our bravehearts on every 15 August and 26 January. This inspires students and instils fortitude in them to act for the nation. Our jawans can never be given back for what they do for the nation, nevertheless giving honour to them gives us a great satisfaction.",
 };
 
 export const ActOfService: customeOverViewType = {
   heading: "Act of Service",
   content:
-    "Recognizing the significance of blood donation, charity, financial aid, health and hygiene, plantation drives, and addressing societal issues, SRMCEM has taken proactive steps since its inception in 2012. The institute has initiated various programs to support the growth and development of nearby communities and provide a platform for raising concerns with relevant government bodies. ",
+    "Recognizing the significance of blood donation, charity, financial aid, health and hygiene, plantation drives, and addressing societal issues, SRMCM has taken proactive steps since its inception in 2012. The institute has initiated various programs to support the growth and development of nearby communities and provide a platform for raising concerns with relevant government bodies. ",
 };
 
 export const StudentDrivenClubs: customeOverViewType = {
   heading: "Student Driven Clubs",
   content:
-    "Becoming part of a student club at SRMCEM is more than a pastime—it's a journey of transformation. It links you to a dynamic community, fosters personal growth, and, above all, ensures endless fun!",
+    "Becoming part of a student club at SRMCM is more than a pastime—it's a journey of transformation. It links you to a dynamic community, fosters personal growth, and, above all, ensures endless fun!",
 };
 export const WiwaClubData: customeOverViewType = {
   heading: "WIWA Club",
@@ -127,7 +127,7 @@ export const administrationOverviewData: customeOverViewType = {
 export const iqacOverviewData: customeOverViewType = {
   heading: "IQAC Overview",
   content:
-    " SRMCEM emphasizes sustained quality assurance to foster a culture of continuous improvement at both institutional and disciplinary levels. An institution-wide quality management system forms the backbone for external quality assurance, such as accreditation. The Internal Quality Assurance Cell (IQAC) actively evaluates accreditation needs and drives conscious, catalytic enhancements to elevate overall institutional performance.",
+    " SRMCM emphasizes sustained quality assurance to foster a culture of continuous improvement at both institutional and disciplinary levels. An institution-wide quality management system forms the backbone for external quality assurance, such as accreditation. The Internal Quality Assurance Cell (IQAC) actively evaluates accreditation needs and drives conscious, catalytic enhancements to elevate overall institutional performance.",
 };
 
 export const abhivyaktiData: customeOverViewType = {
@@ -191,7 +191,7 @@ export const DepartmentITOverviewData: customeOverViewType = {
   heading: "Overview",
   content: `The Department of Information Technology at Shri Ramswaroop Memorial College of Engineering & Management was established in 2001 with initial intake of 60. The intake was increased to 120 in the year 2007.
 
-B.Tech. programme in Information Technology at SRMCEM provides students with application-based learning. It prepares them to be equipped with cutting-edge technology so they can confront and serve society with greater professionalism, self-control, and optimism. The program’s primary goal is to foster curiosity and inquisitive thinking together with a sense of service to the country and society as a whole, as well as the ability to identify the need for change and spearhead it in order to improve living conditions worldwide.
+B.Tech. programme in Information Technology at SRMCM provides students with application-based learning. It prepares them to be equipped with cutting-edge technology so they can confront and serve society with greater professionalism, self-control, and optimism. The program’s primary goal is to foster curiosity and inquisitive thinking together with a sense of service to the country and society as a whole, as well as the ability to identify the need for change and spearhead it in order to improve living conditions worldwide.
 
 The Department provides students with hands-on experience through well-equipped computer programming labs. Additionally, the department supports high-Caliber research and creative projects in a number of linked fields. The department places a strong emphasis on using learning resources to gain knowledge and abilities.
 
@@ -244,7 +244,7 @@ The Department facilitates communication between academia and business by:
 
 export const DepartmentManagementOverviewData: customeOverViewType = {
   heading: "Overview",
-  content: `The MBA programme of SRMCEM is its flagship postgraduate programme. its main objective is to develop pursuing students into competent managers capable of working in any area of organized activity with ability to achieve excellence while contributing to the larger cause. The programme specifically attempts to equip students with interpersonal skills and managerial decision making. It endeavours to develop leadership abilities in the students so that they may act as change agents for the better causes like integrity, honesty and fairness in decision making. The MBA programme of SRMCEM is based on industry compliant training in business operations. It includes management fests, mock-parliaments on contemporary issues, debates, business quizzes as a necessary part of curricular activities. 
+  content: `The MBA programme of SRMCM is its flagship postgraduate programme. its main objective is to develop pursuing students into competent managers capable of working in any area of organized activity with ability to achieve excellence while contributing to the larger cause. The programme specifically attempts to equip students with interpersonal skills and managerial decision making. It endeavours to develop leadership abilities in the students so that they may act as change agents for the better causes like integrity, honesty and fairness in decision making. The MBA programme of SRMCM is based on industry compliant training in business operations. It includes management fests, mock-parliaments on contemporary issues, debates, business quizzes as a necessary part of curricular activities. 
   
   
   
@@ -741,5 +741,5 @@ export const ImpPoliciesOverviewData: customeOverViewType = {
 export const NewslettersOverviewData: customeOverViewType = {
   heading: "Newsletters",
   content:
-    "The Newsletter section of the college serves as a dynamic platform showcasing the latest campus events, academic milestones, faculty achievements, and student success stories. Each edition provides insights into workshops, seminars, research initiatives, and cultural activities, fostering a sense of community and engagement. Designed to keep students, faculty, and alumni informed, the newsletter reflects the institution’s commitment to excellence and innovation. Stay updated with the vibrant happenings at SRMCEM by exploring our latest issues on the official website.",
+    "The Newsletter section of the college serves as a dynamic platform showcasing the latest campus events, academic milestones, faculty achievements, and student success stories. Each edition provides insights into workshops, seminars, research initiatives, and cultural activities, fostering a sense of community and engagement. Designed to keep students, faculty, and alumni informed, the newsletter reflects the institution’s commitment to excellence and innovation. Stay updated with the vibrant happenings at SRMCM by exploring our latest issues on the official website.",
 };

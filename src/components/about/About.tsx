@@ -178,7 +178,7 @@ const About: React.FC = () => {
 
       <div className={`${Classes["container"]} py-10`}>
         <h2 className="text-center text-3xl font-bold">News</h2>
-        <p className="text-xl font-semibold text-center">Stay Informed, Stay Inspired: SRMCEM in Focus !</p>
+        <p className="text-xl font-semibold text-center">Stay Informed, Stay Inspired: SRMCM in Focus !</p>
         <div className="news-grid-part mt-14 manage-grid-hidden">
           {newsImgData.map((ele) => (
             <div className="border border-gray-200 hover:border-[#ffb703] rounded-md p-3 cursor-pointer transition-all duration-200 ">

@@ -14,7 +14,7 @@ import { feeStructureData } from "../../../data/FeeStructureData";
 const faqs = [
   {
     q: "Which is the best AKTU College in Lucknow for Electronics and Communication Engineering?",
-    a: "SRMCEM offers an AKTU-approved ECE program with modern laboratories, experienced faculty, and industry-focused learning.",
+    a: "SRMCM offers an AKTU-approved ECE program with modern laboratories, experienced faculty, and industry-focused learning.",
   },
   {
     q: "What is the scope of Electronics and Communication Engineering?",
@@ -33,7 +33,7 @@ const faqs = [
     a: "Yes. Many ECE graduates build careers in software development, cloud computing, data analytics, and IT services alongside core electronics roles.",
   },
   {
-    q: "Does SRMCEM provide practical laboratory training?",
+    q: "Does SRMCM provide practical laboratory training?",
     a: "Yes. Students perform experiments in communication, embedded systems, digital electronics, and microprocessor laboratories.",
   },
   {
@@ -49,8 +49,8 @@ const faqs = [
     a: "Yes. It offers opportunities in both hardware and software industries with growing demand for skilled professionals.",
   },
   {
-    q: "Why choose SRMCEM for ECE?",
-    a: "SRMCEM combines quality academics, practical exposure, industry interaction, and placement assistance under the AKTU framework.",
+    q: "Why choose SRMCM for ECE?",
+    a: "SRMCM combines quality academics, practical exposure, industry interaction, and placement assistance under the AKTU framework.",
   },
 ];
 const DepartmentElectronicsAndComm: React.FC = () => {

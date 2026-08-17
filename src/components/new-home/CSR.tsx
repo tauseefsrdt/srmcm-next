@@ -132,12 +132,7 @@ const CSR = () => {
           <p
             className={`${sectionDesc} ${isExpanded ? "line-clamp-none" : "line-clamp-2 sm:line-clamp-none"}`}
           >
-            Education at SRMCM extends beyond classrooms. Through blood donation
-            drives, National Cadet Corps (NCC), environmental campaigns, rural
-            outreach programmes and social awareness initiatives, students
-            develop leadership, responsibility and compassion. These experiences
-            help shape socially responsible engineers and professionals who
-            contribute positively to society while building successful careers.
+            Education at SRMCM extends beyond classrooms. Through blood donation drives, National Cadet Corps (NCC), environmental campaigns, rural outreach programmes and social awareness initiatives, students develop leadership, responsibility and compassion. These experiences help shape socially responsible engineers and professionals who contribute positively to society while building successful careers.
           </p>{" "}
           <button
             onClick={() => setIsExpanded(!isExpanded)}

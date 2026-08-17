@@ -15,14 +15,14 @@ import { feeStructureData } from '../../data/FeeStructureData';
 const faqs = [
   {
     q: "Which is the best AKTU College in Lucknow for Cyber Security?",
-    a: "SRMCEM offers B.Tech CSE (Cyber Security) under the AKTU curriculum with specialized training in ethical hacking, network security, digital forensics, cryptography, and cyber defense.",
+    a: "SRMCM offers B.Tech CSE (Cyber Security) under the AKTU curriculum with specialized training in ethical hacking, network security, digital forensics, cryptography, and cyber defense.",
   },
   {
     q: "What is Cyber Security in B.Tech?",
     a: "Cyber Security is a Computer Science specialization that focuses on protecting computer systems, networks, applications, and digital information from cyber threats and attacks.",
   },
   {
-    q: "Does SRMCEM follow the latest AKTU syllabus for Cyber Security?",
+    q: "Does SRMCM follow the latest AKTU syllabus for Cyber Security?",
     a: "Yes. The Cyber Security program follows the latest AKTU curriculum while integrating practical labs, cybersecurity tools, simulations, and project-based learning.",
   },
   {
@@ -38,7 +38,7 @@ const faqs = [
     a: "Students study Ethical Hacking, Cryptography, Network Security, Cloud Security, Digital Forensics, Malware Analysis, Risk Management, and Secure Software Development.",
   },
   {
-    q: "Does SRMCEM provide practical Cyber Security training?",
+    q: "Does SRMCM provide practical Cyber Security training?",
     a: "Yes. Students gain hands-on experience through cybersecurity laboratories, penetration testing exercises, workshops, technical events, internships, and real-world security projects.",
   },
   {
@@ -50,8 +50,8 @@ const faqs = [
     a: "Cyber Security is a specialized branch of Computer Science designed for students interested in information security, ethical hacking, digital investigations, and cyber defense.",
   },
   {
-    q: "Why choose SRMCEM for Cyber Security in Lucknow?",
-    a: "SRMCEM combines an AKTU-approved curriculum with experienced faculty, practical cybersecurity training, industry interaction, and placement support to prepare students for one of the fastest-growing technology careers.",
+    q: "Why choose SRMCM for Cyber Security in Lucknow?",
+    a: "SRMCM combines an AKTU-approved curriculum with experienced faculty, practical cybersecurity training, industry interaction, and placement support to prepare students for one of the fastest-growing technology careers.",
   },
 ];
 const CyberSecurity: React.FC = () => {

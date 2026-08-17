@@ -27,7 +27,7 @@ const afidavitAntiraging = "/pdf/admission-dashboard/affidavit-Antiragging.pdf";
 export const studentWelfareData = {
     heading: "Student Welfare",
     content:
-        "Student Welfare Cell of SRMCEM is meant to provide assistance to students in various ways which include solving marksheet related issues, providing character certificates, bonafide certificates, transfer certificates, migration certificates, various event related certificates, college merit holder's certificates, senate certificates, assistance in admission related issues, and bus related issues.",
+        "Student Welfare Cell of SRMCM is meant to provide assistance to students in various ways which include solving marksheet related issues, providing character certificates, bonafide certificates, transfer certificates, migration certificates, various event related certificates, college merit holder's certificates, senate certificates, assistance in admission related issues, and bus related issues.",
     contact_person: {
         icons: <IoMdContact size={30} />,
         title: "Contact Person",

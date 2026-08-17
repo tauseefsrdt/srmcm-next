@@ -35,7 +35,7 @@ export const facilitiesCardData: FacilityTypes[] = [
   {
     title: "Computer Labs",
     description:
-      "SRMCEM has well equipped computer centre. The entire campus is connected through Local Area Network, including the library and the hostels. There is 24-hour internet connectivity with data transfer speed of 200 Mbps. Online UPSs are installed for uninterrupted power supply in each lab.Open Learning Area(OLA) managed by computer certre is WiFi designated space for students' interactions & collaboration. It showcases innovations in educational technology, interactions using digital media, 2D/3D visual experiments, open lectures and more. BYOD (Bring Your Own Device) is adopted to work in the OLA.The computer centre is divided into 23 laboratories with about 32 systems in each lab.It has Microsoft Campus agreement.",
+      "SRMCM has well equipped computer centre. The entire campus is connected through Local Area Network, including the library and the hostels. There is 24-hour internet connectivity with data transfer speed of 200 Mbps. Online UPSs are installed for uninterrupted power supply in each lab.Open Learning Area(OLA) managed by computer certre is WiFi designated space for students' interactions & collaboration. It showcases innovations in educational technology, interactions using digital media, 2D/3D visual experiments, open lectures and more. BYOD (Bring Your Own Device) is adopted to work in the OLA.The computer centre is divided into 23 laboratories with about 32 systems in each lab.It has Microsoft Campus agreement.",
     imageUrl: newComp,
   },
   // {
@@ -69,7 +69,7 @@ export const facilitiesCardData: FacilityTypes[] = [
                 </p>
 
                 <p class="mt-2">
-                    The hostel facility at SRMCEM makes its students experience home like living and learning even though they are away from their homes. Separate and well furnished hostels for boys and girls alike are independently equipped with all amenities such as water purifiers, water coolers, hot water supply etc. The college hostels have indoor game facilities to make its inmates physically fit. Facilities such as well equipped gymnasium, library, and Wi-Fi is available for the hostel inmates separately.
+                    The hostel facility at SRMCM makes its students experience home like living and learning even though they are away from their homes. Separate and well furnished hostels for boys and girls alike are independently equipped with all amenities such as water purifiers, water coolers, hot water supply etc. The college hostels have indoor game facilities to make its inmates physically fit. Facilities such as well equipped gymnasium, library, and Wi-Fi is available for the hostel inmates separately.
                 </p>
             </div>
   `,
@@ -92,7 +92,7 @@ export const facilitiesCardData: FacilityTypes[] = [
     <div class="course-text" style="text-align: justify;">
 
                 <p>
-                    The Conference Room at SRMCEM provides for meetings, presentations, and corporate recruitment proceedings. It is IT enabled with state of the art infrastructure.  It includes:
+                    The Conference Room at SRMCM provides for meetings, presentations, and corporate recruitment proceedings. It is IT enabled with state of the art infrastructure.  It includes:
                 </p>
 
                 <p>
@@ -236,7 +236,7 @@ export const otherfacilitiesCardData: FacilityTypes[] = [
   {
     title: "Mess & Canteen Facilities",
     description:
-      "Girls and boys hostels at SRMCEM have separate dining facility. Each mess is spacious with apposite dining furniture. All hostels have their own independent mess committee comprising students. The mess committee decides the menu and revises it from time to time in accordance to seasons and taste. The quality of food is also checked by the mess committee. That is to say it’s the students who decide the menu according to which meals are prepared and served. Mess staff is cleanliness-conscious and it ensures that the food is prepared and served in a hygienic manner.The college also has a good canteen.Fresh food and beverages are served till late hours.",
+      "Girls and boys hostels at SRMCM have separate dining facility. Each mess is spacious with apposite dining furniture. All hostels have their own independent mess committee comprising students. The mess committee decides the menu and revises it from time to time in accordance to seasons and taste. The quality of food is also checked by the mess committee. That is to say it’s the students who decide the menu according to which meals are prepared and served. Mess staff is cleanliness-conscious and it ensures that the food is prepared and served in a hygienic manner.The college also has a good canteen.Fresh food and beverages are served till late hours.",
     imageUrl: newMess,
   },
   {
@@ -252,7 +252,7 @@ export const otherfacilitiesCardData: FacilityTypes[] = [
           <div class="course-text" style="text-align: justify;">
 
                     <p>
-                        SRMCEM has its own dispensary with a doctor in residence. The dispensary is equipped with round-the-clock ambulance facility. The college also has standing arrangements with reputed hospitals in the vicinity for emergency medical aid. A free medical check-up is conducted fortnightly. Students are insured as per AKTU policy.
+                        SRMCM has its own dispensary with a doctor in residence. The dispensary is equipped with round-the-clock ambulance facility. The college also has standing arrangements with reputed hospitals in the vicinity for emergency medical aid. A free medical check-up is conducted fortnightly. Students are insured as per AKTU policy.
                     </p>
                     <br>
                     <hr>
@@ -300,12 +300,12 @@ export const otherfacilitiesCardData: FacilityTypes[] = [
 
 export const otherFacilitiesCardLayoutData: otherFacilitiesCardLayoutDataTypes = {
   title: "Other Facilities",
-  content: "From innovative research spaces to interactive learning environments, SRMCEM offers a range of facilities.",
+  content: "From innovative research spaces to interactive learning environments, SRMCM offers a range of facilities.",
 };
 
 export const facilitiesCardLayoutData: otherFacilitiesCardLayoutDataTypes = {
   title: "Academic Facilities",
-  content: "From innovative research spaces to interactive learning environments, SRMCEM offers a range of academic facilities.",
+  content: "From innovative research spaces to interactive learning environments, SRMCM offers a range of academic facilities.",
 };
 
 export const facilitiesOtherCardsData: CustomCardGridDataTypes[] = [
@@ -331,7 +331,7 @@ export const facilitiesOtherCardsData: CustomCardGridDataTypes[] = [
 
 export const transportationData: transportationDataTypes = {
   content:
-    "SRMCEM offers top-notch sports and recreational facilities, covering a range of indoor and outdoor activities such as chess, carrom, badminton, tennis, basketball, volleyball, football, and cricket. The campus boasts extensive sports facilities, including a gymnasium, aligning with the belief that a healthy mind thrives in a healthy body.",
+    "SRMCM offers top-notch sports and recreational facilities, covering a range of indoor and outdoor activities such as chess, carrom, badminton, tennis, basketball, volleyball, football, and cricket. The campus boasts extensive sports facilities, including a gymnasium, aligning with the belief that a healthy mind thrives in a healthy body.",
   src: bus_img,
   alt: "Campus Sports Facilities",
   contentItem: [

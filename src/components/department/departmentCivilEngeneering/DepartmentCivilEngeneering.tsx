@@ -14,14 +14,14 @@ import { feeStructureData } from "../../../data/FeeStructureData";
 const faqs = [
   {
     q: "Which is the best AKTU College in Lucknow for Civil Engineering?",
-    a: "SRMCEM is among the preferred AKTU-affiliated engineering colleges in Lucknow, offering quality education, laboratories, experienced faculty, and industry-focused learning in Civil Engineering.",
+    a: "SRMCM is among the preferred AKTU-affiliated engineering colleges in Lucknow, offering quality education, laboratories, experienced faculty, and industry-focused learning in Civil Engineering.",
   },
   {
     q: "What career opportunities are available after Civil Engineering from an AKTU college?",
     a: "Graduates can work as Structural Engineers, Site Engineers, Highway Engineers, Construction Managers, Environmental Engineers, Surveyors, and Government Engineers.",
   },
   {
-    q: "Does Civil Engineering at SRMCEM follow the AKTU syllabus?",
+    q: "Does Civil Engineering at SRMCM follow the AKTU syllabus?",
     a: "Yes. The Civil Engineering department follows the latest AKTU curriculum while integrating practical training, industrial visits, and project-based learning.",
   },
   {
@@ -29,7 +29,7 @@ const faqs = [
     a: "Yes. Demand for Civil Engineers continues to grow due to infrastructure development, smart cities, highways, metro projects, and sustainable construction.",
   },
   {
-    q: "Does SRMCEM provide practical training for Civil Engineering students?",
+    q: "Does SRMCM provide practical training for Civil Engineering students?",
     a: "Yes. Students gain practical experience through modern laboratories, surveying equipment, workshops, internships, and industrial exposure.",
   },
   {
@@ -42,14 +42,14 @@ const faqs = [
   },
   {
     q: "Is Civil Engineering available through UPTAC counselling?",
-    a: "Yes. Civil Engineering admissions at SRMCEM are available through UPTAC counselling as per AKTU admission guidelines.",
+    a: "Yes. Civil Engineering admissions at SRMCM are available through UPTAC counselling as per AKTU admission guidelines.",
   },
   {
     q: "What skills are important for Civil Engineering students?",
     a: "Students should develop technical knowledge, analytical thinking, surveying skills, project management, AutoCAD proficiency, and problem-solving abilities.",
   },
   {
-    q: "Why choose SRMCEM for Civil Engineering in Lucknow?",
+    q: "Why choose SRMCM for Civil Engineering in Lucknow?",
     a: "Students benefit from AKTU-approved curriculum, experienced faculty, modern laboratories, practical learning, industry interaction, and placement support.",
   },
 ];

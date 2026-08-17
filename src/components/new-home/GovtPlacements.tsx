@@ -237,7 +237,7 @@ const GovtPlacements = () => {
             Proudly Serving the <span className="text-[#C11E24]">Nation</span>
           </h2>
           <p className={`${sectionDesc}`}>
-            From IAS to ISRO, SRMCEM alumni are serving across India's government and public sector.
+            From IAS to ISRO, SRMCM alumni are serving across India's government and public sector.
           </p>
         </div>
 

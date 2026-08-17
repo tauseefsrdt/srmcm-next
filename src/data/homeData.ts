@@ -137,7 +137,7 @@ export const alumniData: Alumni[] = [
     package: "1.92 Cr PA",
     image: alumni19,
     content:
-      "Studying in the Information Technology department at SRMCEM Lucknow was a wonderful experience for me. The college provided a supportive learning environment with knowledgeable faculty and good academic exposure. During my time there, I gained both technical skills and confidence that helped shape my career. The encouragement from teachers and the opportunities provided through projects and activities were truly valuable. I proudly passed out in 2019 and will always cherish the memories and learning from my college journey.",
+      "Studying in the Information Technology department at SRMCM Lucknow was a wonderful experience for me. The college provided a supportive learning environment with knowledgeable faculty and good academic exposure. During my time there, I gained both technical skills and confidence that helped shape my career. The encouragement from teachers and the opportunities provided through projects and activities were truly valuable. I proudly passed out in 2019 and will always cherish the memories and learning from my college journey.",
   },
   {
     name: "Er. Akshat Jain",
@@ -150,7 +150,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: Akshat,
     content:
-      "I am Akshat Jain, a proud alumnus of the 2012 batch of the Electronics and Communication Engineering program at SRMCEM. It's truly hard to believe that over a decade has passed since I walked through the doors of the college as a student, but the memories remain as fresh as ever. Right after my graduation, although I received multiple job offers from reputed companies, I felt an inner drive to do something more meaningful in life. This led me to prepare for the Civil Services Examination, and I am fortunate to have cleared the exam, eventually joining the Indian Revenue Service (IRS) as a Deputy Commissioner. My career journey has given me the opportunity to serve in different parts of the country in diverse roles and capacities. Reflecting back, I strongly believe that a major part of my success is attributed to the strong foundation laid by the faculty members, my peers, and the overall academic environment at SRMCEM. I would like to extend my heartfelt gratitude to the incredible faculty members who played a pivotal role in shaping my academic and professional journey. Beyond academics, college life was filled with unforgettable moments. One particularly funny memory was during my time as a member of Dracula, a student organization. Back then, we even created an email ID ending with 'Dracula', and to my surprise, I still use that email ID today! It's incredible how certain college moments stay with you forever.",
+      "I am Akshat Jain, a proud alumnus of the 2012 batch of the Electronics and Communication Engineering program at SRMCM. It's truly hard to believe that over a decade has passed since I walked through the doors of the college as a student, but the memories remain as fresh as ever. Right after my graduation, although I received multiple job offers from reputed companies, I felt an inner drive to do something more meaningful in life. This led me to prepare for the Civil Services Examination, and I am fortunate to have cleared the exam, eventually joining the Indian Revenue Service (IRS) as a Deputy Commissioner. My career journey has given me the opportunity to serve in different parts of the country in diverse roles and capacities. Reflecting back, I strongly believe that a major part of my success is attributed to the strong foundation laid by the faculty members, my peers, and the overall academic environment at SRMCM. I would like to extend my heartfelt gratitude to the incredible faculty members who played a pivotal role in shaping my academic and professional journey. Beyond academics, college life was filled with unforgettable moments. One particularly funny memory was during my time as a member of Dracula, a student organization. Back then, we even created an email ID ending with 'Dracula', and to my surprise, I still use that email ID today! It's incredible how certain college moments stay with you forever.",
   },
   {
     name: "Abhay Kumar Singh",
@@ -163,7 +163,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: AbhayKrSingh,
     content:
-      "I am a proud graduate of the 2009 batch in Mechanical Engineering from SRMCEM. After my graduation, I had the opportunity to work with esteemed organizations like TCS, NTPC, and Indian Railways. Currently, I am serving in the Indian Forest Service as a Divisional Forest Officer. I am deeply grateful to SRMCEM and its dedicated faculty for providing me with a strong foundation and a platform that has been instrumental in shaping my career. The knowledge, guidance, and opportunities I received during my time at SRMCEM have played a crucial role in my professional journey, and I will always cherish my association with this esteemed institution.",
+      "I am a proud graduate of the 2009 batch in Mechanical Engineering from SRMCM. After my graduation, I had the opportunity to work with esteemed organizations like TCS, NTPC, and Indian Railways. Currently, I am serving in the Indian Forest Service as a Divisional Forest Officer. I am deeply grateful to SRMCM and its dedicated faculty for providing me with a strong foundation and a platform that has been instrumental in shaping my career. The knowledge, guidance, and opportunities I received during my time at SRMCM have played a crucial role in my professional journey, and I will always cherish my association with this esteemed institution.",
   },
   {
     name: "Subhash Singh Dhami",
@@ -176,7 +176,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: SubhashSingh,
     content:
-      "Graduating from SRMCEM in 2013 with a degree in Mechanical Engineering was a defining milestone in my journey. Currently, as an SDM Malapur and Deputy Collector in Ambedkar Nagar (PCS 2018 batch), I look back at my time at SRMCEM with immense gratitude. The four years I spent at SRMCEM were transformative, providing not just academic excellence but also a competitive and growth-oriented environment. The unwavering support and mentorship of my professors played a crucial role in shaping both my personal and professional aspirations. SRMCEM was more than just a college—it was the foundation of my success.",
+      "Graduating from SRMCM in 2013 with a degree in Mechanical Engineering was a defining milestone in my journey. Currently, as an SDM Malapur and Deputy Collector in Ambedkar Nagar (PCS 2018 batch), I look back at my time at SRMCM with immense gratitude. The four years I spent at SRMCM were transformative, providing not just academic excellence but also a competitive and growth-oriented environment. The unwavering support and mentorship of my professors played a crucial role in shaping both my personal and professional aspirations. SRMCM was more than just a college—it was the foundation of my success.",
   },
   {
     name: "Sakshi Singh",
@@ -202,7 +202,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: DhananjayBajpai,
     content:
-      "I completed my Bachelor's in Electronics and Communication Engineering (ECE) from SRMCEM in 2015, which provided me with a solid foundation and the knowledge to delve into the core of electronics within the corporate world. Following graduation, I served as a Lead Design Engineer for 3.5 years, where I had the opportunity to apply and expand my skills. In January 2019, I moved to the USA to further advance my career. My time at SRMCEM was transformative, teaching me invaluable lessons, one of the most important being that 'hard work is the key to success.' The college not only supported me academically but also emotionally and financially, enabling me to secure an IEEE publication and successfully complete several complex projects. These experiences became key pillars in shaping my career. I would also like to extend my gratitude to Dr. Indu Prabha Singh Ma'am for her unwavering support throughout my M.S. and Ph.D. application process. Her guidance and encouragement were instrumental in helping me navigate the application journey.",
+      "I completed my Bachelor's in Electronics and Communication Engineering (ECE) from SRMCM in 2015, which provided me with a solid foundation and the knowledge to delve into the core of electronics within the corporate world. Following graduation, I served as a Lead Design Engineer for 3.5 years, where I had the opportunity to apply and expand my skills. In January 2019, I moved to the USA to further advance my career. My time at SRMCM was transformative, teaching me invaluable lessons, one of the most important being that 'hard work is the key to success.' The college not only supported me academically but also emotionally and financially, enabling me to secure an IEEE publication and successfully complete several complex projects. These experiences became key pillars in shaping my career. I would also like to extend my gratitude to Dr. Indu Prabha Singh Ma'am for her unwavering support throughout my M.S. and Ph.D. application process. Her guidance and encouragement were instrumental in helping me navigate the application journey.",
   },
 
   {
@@ -216,7 +216,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: prafullaKumar,
     content:
-      "I am a proud alumnus of SRMCEM. The personalized attention from our professors played a key role in bringing out the best in each of us. The college management and faculty were always approachable and supportive, making it a welcoming environment for growth. My time at SRMCEM provided me with invaluable learning experiences that have significantly shaped my future. Beyond academics, I had the opportunity to meet diverse people, explore new technical fields, and learn about professional life. Volunteering at annual college fests, presenting in public spaces, and honing my public speaking skills were all fundamental yet essential aspects of my college journey. These experiences left an indelible mark on me, and as I reflect on my time there, I can confidently say, 'It's a feeling you will never experience again.'",
+      "I am a proud alumnus of SRMCM. The personalized attention from our professors played a key role in bringing out the best in each of us. The college management and faculty were always approachable and supportive, making it a welcoming environment for growth. My time at SRMCM provided me with invaluable learning experiences that have significantly shaped my future. Beyond academics, I had the opportunity to meet diverse people, explore new technical fields, and learn about professional life. Volunteering at annual college fests, presenting in public spaces, and honing my public speaking skills were all fundamental yet essential aspects of my college journey. These experiences left an indelible mark on me, and as I reflect on my time there, I can confidently say, 'It's a feeling you will never experience again.'",
   },
   {
     name: "Er. Abdul Kadir",
@@ -229,7 +229,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: abdulKadir,
     content:
-      "I am Major A. Q. Khan, a proud alumnus of SRMCEM. Currently I am posted in Pune, serving the nation as an Indian Army officer. SRMCEM has played a pivotal role in shaping my life. What I am today, whatever achievements I have been able to do, I am really grateful to the faculty, the teachers and the staff. I am really grateful for all the guidance and mentoring that it receives from the teachers. I owe a lot to SRMCEM in whatever today I am.",
+      "I am Major A. Q. Khan, a proud alumnus of SRMCM. Currently I am posted in Pune, serving the nation as an Indian Army officer. SRMCM has played a pivotal role in shaping my life. What I am today, whatever achievements I have been able to do, I am really grateful to the faculty, the teachers and the staff. I am really grateful for all the guidance and mentoring that it receives from the teachers. I owe a lot to SRMCM in whatever today I am.",
   },
 
   {
@@ -243,7 +243,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: ojaswaDeeepSingh,
     content:
-      "I graduated from SRMCEM in 2018, and I am deeply grateful to my institute for instilling in me a strong passion for acquiring knowledge, which has been invaluable in my professional career. The institute's teaching approach, which emphasizes both theory and practical implementation, guided me toward a disciplined learning mindset that has proven to be highly beneficial in the corporate world. My professors played a crucial role in helping me build on the fundamentals taught in class and the lab. Although I faced challenges in various topics, I was consistently provided with the guidance I needed to overcome them. Additionally, the exposure to professionals from various industries through guest lectures and seminars greatly expanded my perspective, giving me a broader understanding of different fields.",
+      "I graduated from SRMCM in 2018, and I am deeply grateful to my institute for instilling in me a strong passion for acquiring knowledge, which has been invaluable in my professional career. The institute's teaching approach, which emphasizes both theory and practical implementation, guided me toward a disciplined learning mindset that has proven to be highly beneficial in the corporate world. My professors played a crucial role in helping me build on the fundamentals taught in class and the lab. Although I faced challenges in various topics, I was consistently provided with the guidance I needed to overcome them. Additionally, the exposure to professionals from various industries through guest lectures and seminars greatly expanded my perspective, giving me a broader understanding of different fields.",
   },
 
   {
@@ -257,7 +257,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: sumitGangwar,
     content:
-      "I graduated in 2006 from SRMCEM, specializing in the Electronics and Communication (EC) branch. During my time there, I gained valuable knowledge in every term, which I've been able to apply in both my personal and professional life. I truly cherish every moment spent at SRMCEM and the experiences that shaped me along the way.",
+      "I graduated in 2006 from SRMCM, specializing in the Electronics and Communication (EC) branch. During my time there, I gained valuable knowledge in every term, which I've been able to apply in both my personal and professional life. I truly cherish every moment spent at SRMCM and the experiences that shaped me along the way.",
   },
   {
     name: "Somya Bharti",
@@ -270,7 +270,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: somyaBharti,
     content:
-      "My journey at SRMCEM has been truly transformative. The excellent faculty, well-equipped labs, and a strong focus on practical learning helped me build a solid foundation in my field. The college not only provided quality education but also fostered my overall growth through extracurricular activities and industry exposure. The supportive environment and placement opportunities prepared me well for my professional career. I am proud to be an alumnus of this esteemed institution.",
+      "My journey at SRMCM has been truly transformative. The excellent faculty, well-equipped labs, and a strong focus on practical learning helped me build a solid foundation in my field. The college not only provided quality education but also fostered my overall growth through extracurricular activities and industry exposure. The supportive environment and placement opportunities prepared me well for my professional career. I am proud to be an alumnus of this esteemed institution.",
   },
 
   {
@@ -338,7 +338,7 @@ export const alumniData: Alumni[] = [
     package: "28 LPA",
     image: sourabh,
     content:
-      "Working with the IT department at SRMCEM is a unique experience that combines standard technical support with the specific academic workflows of the college.Professors typically act as guides rather than instructors.",
+      "Working with the IT department at SRMCM is a unique experience that combines standard technical support with the specific academic workflows of the college.Professors typically act as guides rather than instructors.",
   },
   {
     name: "Komal Mehrotra",
@@ -351,7 +351,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: komalMehrotra,
     content:
-      "Hi everyone, I'm Komal Mehrotra, graduated back in 2013 from SRMCEM (Ramswaroop) in Electrical and Electronics Engineering, Lucknow. Looking back, the EN department provided a pretty intense program, but it gave me a really solid technical foundation that I still lean on today. The college was well-known for its disciplined environment, and I truly believe that it helped me shape the work ethic and resilience I carry into my leadership roles. Since moving on from the labs and lecture halls of the campus, my career has evolved into the world of Agile delivery. Today, I am based in Bangalore where I serve as an Agile Delivery Manager. I currently lead multiple technical squads, driving high-level delivery metrics and navigating complex project lifecycles — tasks that require the same analytical mindset I first developed during my engineering days. Ramswaroop wasn't just about the degree; it was the place where I learned how to balance technical precision with the discipline required to manage large-scale projects in the corporate world.",
+      "Hi everyone, I'm Komal Mehrotra, graduated back in 2013 from SRMCM (Ramswaroop) in Electrical and Electronics Engineering, Lucknow. Looking back, the EN department provided a pretty intense program, but it gave me a really solid technical foundation that I still lean on today. The college was well-known for its disciplined environment, and I truly believe that it helped me shape the work ethic and resilience I carry into my leadership roles. Since moving on from the labs and lecture halls of the campus, my career has evolved into the world of Agile delivery. Today, I am based in Bangalore where I serve as an Agile Delivery Manager. I currently lead multiple technical squads, driving high-level delivery metrics and navigating complex project lifecycles — tasks that require the same analytical mindset I first developed during my engineering days. Ramswaroop wasn't just about the degree; it was the place where I learned how to balance technical precision with the discipline required to manage large-scale projects in the corporate world.",
   },
 
   {
@@ -378,7 +378,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: mahvishJamil,
     content:
-      "My journey as a mechanical engineer began at SRMCEM, where I graduated in 2013. The strong foundation and guidance I received there played a crucial role in shaping my career. I was fortunate to be campus-placed at Cummins India Limited as an Associate Engineer, where I worked for 5.7 years. Later, I joined Michelin, a renowned French company, as a Technical Product Manager and contributed there for 5.4 years. Currently, I am pursuing an MBA in E-Programming from Berlin University. Throughout my diverse career path, the unwavering support and mentorship from SRMCEM and its incredible faculty have been invaluable. The knowledge and insights I gained during my time there continue to guide my professional decisions. SRMCEM was more than just an academic institution for me — it was a pivotal force in my personal and professional growth.",
+      "My journey as a mechanical engineer began at SRMCM, where I graduated in 2013. The strong foundation and guidance I received there played a crucial role in shaping my career. I was fortunate to be campus-placed at Cummins India Limited as an Associate Engineer, where I worked for 5.7 years. Later, I joined Michelin, a renowned French company, as a Technical Product Manager and contributed there for 5.4 years. Currently, I am pursuing an MBA in E-Programming from Berlin University. Throughout my diverse career path, the unwavering support and mentorship from SRMCM and its incredible faculty have been invaluable. The knowledge and insights I gained during my time there continue to guide my professional decisions. SRMCM was more than just an academic institution for me — it was a pivotal force in my personal and professional growth.",
   },
   {
     name: "Rajat Awasthi",
@@ -391,7 +391,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: rajatAwasthi,
     content:
-      "I am extremely grateful to Shri Ramswaroop College of Engineering and Management (SRMCEM) for inculcating discipline and hard work in me. The values and knowledge I gained during my time at SRMCEM played a crucial role in my success, helping me secure Rank 58 in the Haryana PCS exam. I extend my heartfelt thanks to my teachers and the institution for providing such a motivating and enriching environment that shaped my journey. The guidance, academic rigor, and support I received at SRMCEM have been instrumental in achieving this milestone.",
+      "I am extremely grateful to Shri Ramswaroop College of Engineering and Management (SRMCM) for inculcating discipline and hard work in me. The values and knowledge I gained during my time at SRMCM played a crucial role in my success, helping me secure Rank 58 in the Haryana PCS exam. I extend my heartfelt thanks to my teachers and the institution for providing such a motivating and enriching environment that shaped my journey. The guidance, academic rigor, and support I received at SRMCM have been instrumental in achieving this milestone.",
   },
   {
     name: "Ujjawala Sharma",
@@ -404,7 +404,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: ujjawalaSharma,
     content:
-      "I am grateful to Shri Ramswaroop College of Engineering and Management (SRMCEM) for providing a strong academic foundation and a disciplined learning environment. The knowledge and skills I gained here have been instrumental in shaping my career. After graduating in 2013, I worked at TCS, and currently, I am a Senior Integration Consultant at Ultimate Kronos Group (UKG). I sincerely thank my teachers for their invaluable guidance and support.",
+      "I am grateful to Shri Ramswaroop College of Engineering and Management (SRMCM) for providing a strong academic foundation and a disciplined learning environment. The knowledge and skills I gained here have been instrumental in shaping my career. After graduating in 2013, I worked at TCS, and currently, I am a Senior Integration Consultant at Ultimate Kronos Group (UKG). I sincerely thank my teachers for their invaluable guidance and support.",
   },
   {
     name: "Lalit Tiwari",
@@ -417,7 +417,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: lalitTiwari,
     content:
-      "The abilities which one possess naturally are nurtured and groomed here at this college very efficiently and diligently. The memories I shared during my college days are always refreshing and everlasting. I thank all my faculties and staff of SRMCEM for their enduring efforts.",
+      "The abilities which one possess naturally are nurtured and groomed here at this college very efficiently and diligently. The memories I shared during my college days are always refreshing and everlasting. I thank all my faculties and staff of SRMCM for their enduring efforts.",
   },
   {
     name: "Amit Kumar Singh",
@@ -469,7 +469,7 @@ export const alumniData: Alumni[] = [
     package: "",
     image: shashankNigam,
     content:
-      "It has been a journey of knowledge and hard work in the college that has transformed our life from being college passed out to holding a good position in Industry. SRMCEM, has taught us so well and faculty and training pattern is very effective in sheer learning and building our quality. I always thank my college and recommend it for anyone wanted to pursue a professional course.",
+      "It has been a journey of knowledge and hard work in the college that has transformed our life from being college passed out to holding a good position in Industry. SRMCM, has taught us so well and faculty and training pattern is very effective in sheer learning and building our quality. I always thank my college and recommend it for anyone wanted to pursue a professional course.",
   },
   {
     name: "Arpit Rastogi",
@@ -714,7 +714,7 @@ export const alumniData: Alumni[] = [
     degree1: "B.Tech (Batch: 2017)",
     company1: "Tata Consultancy Services",
     content:
-      "As a student of SRMCEM, I can confidently say that my experience at this institution was truly invaluable. The college not only provided me with a solid academic foundation but also nurtured my personal growth and development. The dedicated and experienced faculty members went above and beyond to create a conducive learning environment, encouraging critical thinking, creativity, and collaboration. The well-rounded curriculum, complemented by a wide range of extracurricular activities, enabled me to explore my interests and acquire valuable skills beyond the classroom.",
+      "As a student of SRMCM, I can confidently say that my experience at this institution was truly invaluable. The college not only provided me with a solid academic foundation but also nurtured my personal growth and development. The dedicated and experienced faculty members went above and beyond to create a conducive learning environment, encouraging critical thinking, creativity, and collaboration. The well-rounded curriculum, complemented by a wide range of extracurricular activities, enabled me to explore my interests and acquire valuable skills beyond the classroom.",
   },
   {
     name: "OJASWA DEEP SINGH",
@@ -726,7 +726,7 @@ export const alumniData: Alumni[] = [
     degree1: "M.C.A. (Batch: 2018)",
     company1: "Wipro",
     content:
-      "I graduated from SRMCEM in 2018 and I’m highly thankful to grateful to my institute for inculcating in me a deep sense of gathering knowledge which helped me a lot in my professional career . The ideology of teaching & implementation leads students towards learning and discipline which directly helps in corporate world. The teachers helped me to work out of the basic taught in the class ,in the lab. I got stuck in many topics but I repeatedly found the guidance. The exposure of professionals of various fields through guest lectures & seminars helped me to broaden my perspective of different fields.",
+      "I graduated from SRMCM in 2018 and I’m highly thankful to grateful to my institute for inculcating in me a deep sense of gathering knowledge which helped me a lot in my professional career . The ideology of teaching & implementation leads students towards learning and discipline which directly helps in corporate world. The teachers helped me to work out of the basic taught in the class ,in the lab. I got stuck in many topics but I repeatedly found the guidance. The exposure of professionals of various fields through guest lectures & seminars helped me to broaden my perspective of different fields.",
   },
   {
     name: "Punit Srivastava",
@@ -738,7 +738,7 @@ export const alumniData: Alumni[] = [
     degree1: "M.C.A. (Batch: 2018)",
     company1: "Wipro",
     content:
-      "4 yrs of life in SRMCEM where one of my best moments which, I will cherish all my life . I met the best teachers and many inspiring personalities. Thanks to my faculty & Director sir for their support and guiding me in right direction . It helped me in achieving my dream job at a world class MNC.",
+      "4 yrs of life in SRMCM where one of my best moments which, I will cherish all my life . I met the best teachers and many inspiring personalities. Thanks to my faculty & Director sir for their support and guiding me in right direction . It helped me in achieving my dream job at a world class MNC.",
   },
   {
     name: "SRISHTI TIWARI (IT 2023) ",
@@ -750,7 +750,7 @@ export const alumniData: Alumni[] = [
     degree1: "B.Sc. IT (Batch: 2018)",
     company1: "British Telecom",
     content:
-      "I am honored to share my experience as a student of SRMCEM, a renowned college that has truly left a memorable mark on my academic and professional journey. The college's outstanding placement cell facilitated valuable connections with prestigious companies, leading to promising employment opportunities. Their role in kick starting my career as a fresher is truly commendable. I am honored to have experienced such invaluable support at SRMCEM",
+      "I am honored to share my experience as a student of SRMCM, a renowned college that has truly left a memorable mark on my academic and professional journey. The college's outstanding placement cell facilitated valuable connections with prestigious companies, leading to promising employment opportunities. Their role in kick starting my career as a fresher is truly commendable. I am honored to have experienced such invaluable support at SRMCM",
   },
 
   {
@@ -763,7 +763,7 @@ export const alumniData: Alumni[] = [
     degree1: "B.Sc. IT (Batch: 2018)",
     company1: "British Telecom",
     content:
-      "My time at SRMCEM has been truly remarkable. The professors are not just educators but mentors who invest in their students' success. The campus environment is vibrant, fostering a sense of community and I made lifelong friends through various clubs and organizations. The emphasis on real-world experience prepared me for my career, and the placement cell played a crucial role in helping me secure a job in my desired field. I highly recommend it to anyone seeking a well-rounded college experience.",
+      "My time at SRMCM has been truly remarkable. The professors are not just educators but mentors who invest in their students' success. The campus environment is vibrant, fostering a sense of community and I made lifelong friends through various clubs and organizations. The emphasis on real-world experience prepared me for my career, and the placement cell played a crucial role in helping me secure a job in my desired field. I highly recommend it to anyone seeking a well-rounded college experience.",
   },
   {
     name: "KHUSHI AGARWAL(CS 2023)",
@@ -775,7 +775,7 @@ export const alumniData: Alumni[] = [
     degree1: "B.Sc. IT (Batch: 2018)",
     company1: "British Telecom",
     content:
-      "My experience at SRMCEM has been magnificent, and it is entirely due to the outstanding faculty members who were constantly present to assist and inspire me to do my very best. I would like to express my profound gratitude to the placement cell of the college, which has played an integral role in determining my career path. Through the process of holding mock interviews and resume review sessions, they have helped to increase my confidence and build the skills necessary for the professional journey.",
+      "My experience at SRMCM has been magnificent, and it is entirely due to the outstanding faculty members who were constantly present to assist and inspire me to do my very best. I would like to express my profound gratitude to the placement cell of the college, which has played an integral role in determining my career path. Through the process of holding mock interviews and resume review sessions, they have helped to increase my confidence and build the skills necessary for the professional journey.",
   },
   {
     name: "Rashi Gupta(IT)",
@@ -787,7 +787,7 @@ export const alumniData: Alumni[] = [
     degree1: "B.Sc. IT (Batch: 2018)",
     company1: "British Telecom",
     content:
-      "I am extremely grateful for my time at SRMCEM. Exceptional placement support and the presence of multiple renowned companies with attractive packages for hiring made my college journey genuinely remarkable. The college's dedicated placement cell worked tirelessly to provide us abundant opportunities and guidance, resulting in numerous job offers from top companies. I had the privilege of interacting with leading organizations and securing a position at HSBC Technology India.",
+      "I am extremely grateful for my time at SRMCM. Exceptional placement support and the presence of multiple renowned companies with attractive packages for hiring made my college journey genuinely remarkable. The college's dedicated placement cell worked tirelessly to provide us abundant opportunities and guidance, resulting in numerous job offers from top companies. I had the privilege of interacting with leading organizations and securing a position at HSBC Technology India.",
   },
   {
     name: "Aparna Singh (CSE 2023)",
@@ -799,7 +799,7 @@ export const alumniData: Alumni[] = [
     degree1: "B.Sc. IT (Batch: 2018)",
     company1: "British Telecom",
     content:
-      "I am happy to share my experience at SRMCEM. The professors at our college are very dedicated and hardworking. They try their best so that the students achieve academic success. Also the placement cell at SRMCEM is exceptionally good. The staff of the placement cell tries their best to provide personalized guidance and support to all the students so that they are prepared well for securing a rewarding job and achieving success.",
+      "I am happy to share my experience at SRMCM. The professors at our college are very dedicated and hardworking. They try their best so that the students achieve academic success. Also the placement cell at SRMCM is exceptionally good. The staff of the placement cell tries their best to provide personalized guidance and support to all the students so that they are prepared well for securing a rewarding job and achieving success.",
   },
   {
     name: "Asmit Srivastava(CSE 2023)",
@@ -811,7 +811,7 @@ export const alumniData: Alumni[] = [
     degree1: "B.Sc. IT (Batch: 2018)",
     company1: "British Telecom",
     content:
-      "I am immensely grateful to SRMCEM for the holistic education, unwavering support, and remarkable opportunities it provided. The professor's expertise, the efforts of the placement cell, and the overall maintenance and discipline of the college have played a crucial role in my success. They not only imparted theoretical knowledge but also encouraged practical learning through well-equipped labs and hands-on projects.",
+      "I am immensely grateful to SRMCM for the holistic education, unwavering support, and remarkable opportunities it provided. The professor's expertise, the efforts of the placement cell, and the overall maintenance and discipline of the college have played a crucial role in my success. They not only imparted theoretical knowledge but also encouraged practical learning through well-equipped labs and hands-on projects.",
   },
 ];
 
@@ -871,9 +871,9 @@ export const newsData = [
     }, // Replace with actual image URLs
 
     date: " 12 MARCH 2026",
-    title: "SRMCEM Alumnus Mr. Suyash Dwivedi Secures AIR 94 in UPSC Civil Services Examination",
+    title: "SRMCM Alumnus Mr. Suyash Dwivedi Secures AIR 94 in UPSC Civil Services Examination",
     description:
-      "Lucknow: Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), Lucknow proudly announces that its distinguished alumnus Mr. Suyash Dwivedi (Enrollment No. 14-122-0216) has secured All India Rank (AIR) 94 in the prestigious UPSC Civil Services Examination. Suyash is an alumnus of the Department of Mechanical Engineering Batch 2014–2018. Mr. Suyash started his career in Indian Army and presently he is in CISF posted at Assam. Hon’ble Er. Pankaj Agarwal ji, Founder-SRMCEM expresses his heartiest congratulations to Suyash and shared that Suyash was a brilliant and genius student. The Department of Mechanical Engineering has also expressed immense pride in his outstanding achievement and congratulated him for bringing laurels to the institution. During his academic tenure at SRMCEM, Suyash was known for his dedication, sincerity, and strong academic performance. He graduated with honors and consistently demonstrated a keen interest in innovation and problem-solving. According to his faculty mentors Er. Shivendra Srivastava and Er. Vivek Agnihotri, who guided him during his academic projects, Suyash was a highly committed and talented student with exceptional determination. In his B. Tech final year, he worked on a project titled “Android-Based All-Purpose Agriculture Machine” under the guidance of Er. Shivendra Srivastava. The project reflected his technical aptitude, leadership qualities, and strong teamwork skills. The entire SRMCEM fraternity congratulates Suyash Dwivedi on this remarkable accomplishment and wishes him great success in his future role in public service and nation-building.",
+      "Lucknow: Shri Ramswaroop Memorial College of Engineering and Management (SRMCM), Lucknow proudly announces that its distinguished alumnus Mr. Suyash Dwivedi (Enrollment No. 14-122-0216) has secured All India Rank (AIR) 94 in the prestigious UPSC Civil Services Examination. Suyash is an alumnus of the Department of Mechanical Engineering Batch 2014–2018. Mr. Suyash started his career in Indian Army and presently he is in CISF posted at Assam. Hon’ble Er. Pankaj Agarwal ji, Founder-SRMCM expresses his heartiest congratulations to Suyash and shared that Suyash was a brilliant and genius student. The Department of Mechanical Engineering has also expressed immense pride in his outstanding achievement and congratulated him for bringing laurels to the institution. During his academic tenure at SRMCM, Suyash was known for his dedication, sincerity, and strong academic performance. He graduated with honors and consistently demonstrated a keen interest in innovation and problem-solving. According to his faculty mentors Er. Shivendra Srivastava and Er. Vivek Agnihotri, who guided him during his academic projects, Suyash was a highly committed and talented student with exceptional determination. In his B. Tech final year, he worked on a project titled “Android-Based All-Purpose Agriculture Machine” under the guidance of Er. Shivendra Srivastava. The project reflected his technical aptitude, leadership qualities, and strong teamwork skills. The entire SRMCM fraternity congratulates Suyash Dwivedi on this remarkable accomplishment and wishes him great success in his future role in public service and nation-building.",
     // guest: "Honorable Executive Director Er. Pankaj Agarwal, Honorable Additional Executive Director Er. Pooja Agarwal & Honorable Academic Consultant Ms. Aarushi Agarwal ",
   },
   {
@@ -886,7 +886,7 @@ export const newsData = [
     date: "09 September 2025",
     title: "Gold Medalist - Rank 1 in Dr. A.P.J. Abdul Kalam Technical University, Lucknow",
     description:
-      "It is a matter of immense pride and honor for the institution to celebrate the outstanding achievement of Ms. Muskan Bansal, who has secured Rank 1 at Dr. A.P.J. Abdul Kalam Technical University (AKTU) and has been conferred with the prestigious Gold Medal for the academic session 2021–2025. She was further honored to receive this distinguished award from the Hon’ble Governor of Uttar Pradesh, Smt.Anandiben Patel, making the occasion even more momentous and memorable. This exceptional accomplishment is a testament to her unwavering dedication, academic excellence, and relentless commitment to hard work.Her success not only brings great recognition to the institution but also serves as an inspiration to students across the state. The entire SRMCEM fraternity extends its heartfelt congratulations to Ms.Muskan Bansal on this remarkable achievement and wishes her continued success and a bright future in all her endeavors.",
+      "It is a matter of immense pride and honor for the institution to celebrate the outstanding achievement of Ms. Muskan Bansal, who has secured Rank 1 at Dr. A.P.J. Abdul Kalam Technical University (AKTU) and has been conferred with the prestigious Gold Medal for the academic session 2021–2025. She was further honored to receive this distinguished award from the Hon’ble Governor of Uttar Pradesh, Smt.Anandiben Patel, making the occasion even more momentous and memorable. This exceptional accomplishment is a testament to her unwavering dedication, academic excellence, and relentless commitment to hard work.Her success not only brings great recognition to the institution but also serves as an inspiration to students across the state. The entire SRMCM fraternity extends its heartfelt congratulations to Ms.Muskan Bansal on this remarkable achievement and wishes her continued success and a bright future in all her endeavors.",
     // guest: "Honorable Executive Director Er. Pankaj Agarwal, Honorable Additional Executive Director Er. Pooja Agarwal & Honorable Academic Consultant Ms. Aarushi Agarwal ",
   },
   {
@@ -897,9 +897,9 @@ export const newsData = [
     }, // Replace with actual image URLs
 
     date: "8 MARCH 2026",
-    title: "A proud moment for the SRMCEM family!",
+    title: "A proud moment for the SRMCM family!",
     description:
-      "Our Co-founder and Additional Executive Director, Er. Pooja Agarwal, was honored by the Hon’ble Governor of Uttar Pradesh on the occasion of International Women’s Day (8 March 2026). This prestigious recognition reflects her inspiring leadership, unwavering dedication to education, and strong commitment to empowering women. Adding to the celebration, she also shared her valuable insights at the panel discussion “Digital Bhagidari aur Bharat ki Nari,” organized by The Times of India, highlighting the growing role of women in India’s digital transformation. Heartiest congratulations to Our Co-founder Er. Pooja Agarwal on this remarkable achievement. Her vision and leadership continue to inspire the entire SRMCEM fraternity.",
+      "Our Co-founder and Additional Executive Director, Er. Pooja Agarwal, was honored by the Hon’ble Governor of Uttar Pradesh on the occasion of International Women’s Day (8 March 2026). This prestigious recognition reflects her inspiring leadership, unwavering dedication to education, and strong commitment to empowering women. Adding to the celebration, she also shared her valuable insights at the panel discussion “Digital Bhagidari aur Bharat ki Nari,” organized by The Times of India, highlighting the growing role of women in India’s digital transformation. Heartiest congratulations to Our Co-founder Er. Pooja Agarwal on this remarkable achievement. Her vision and leadership continue to inspire the entire SRMCM fraternity.",
     // guest: "Honorable Executive Director Er. Pankaj Agarwal, Honorable Additional Executive Director Er. Pooja Agarwal & Honorable Academic Consultant Ms. Aarushi Agarwal ",
   },
   {
@@ -910,9 +910,9 @@ export const newsData = [
     }, // Replace with actual image URLs
 
     date: " 16 JAN - 18 JAN 2026",
-    title: "SRMCEM Robotics Club Triumphs at IIT Jodhpur ",
+    title: "SRMCM Robotics Club Triumphs at IIT Jodhpur ",
     description:
-      "The Robotics Club of SRMCEM, Lucknow, showcased exceptional technical brilliance and a strong competitive spirit by securing First Position in the Robowars (30 Kg category) at PROMETEO 2026, a prestigious national-level robotics event organized by IIT Jodhpur and held from January 16 to January 18, 2026, which attracted elite teams from across India. The winning team comprised Gyanendra Verma, Saarthak Pandey, Satyarth Singh, Shashwat Maurya, and Shashwat Singh Rathour, all final-year students of the Computer Science & Engineering department, who demonstrated outstanding innovation, strategic planning, and engineering excellence. In the highly competitive Robowars – 30 Kg category, the team dominated the arena by defeating multiple strong opponents and clinching the Gold position, reflecting their superior robot design, technical expertise, and teamwork. This achievement marks a significant milestone for the SRMCEM Robotics Club, as it highlights not only competitive success but also the institution’s emphasis on hands-on learning, disciplined engineering practices, strategic program planning, and a strong mentorship culture. SRMCEM’s performance at PROMETEO 2026 further strengthens India’s growing presence in the field of robotics and technological innovation, while inspiring future students to pursue excellence and reinforcing the institution’s reputation as a hub of STEM education and innovation.",
+      "The Robotics Club of SRMCM, Lucknow, showcased exceptional technical brilliance and a strong competitive spirit by securing First Position in the Robowars (30 Kg category) at PROMETEO 2026, a prestigious national-level robotics event organized by IIT Jodhpur and held from January 16 to January 18, 2026, which attracted elite teams from across India. The winning team comprised Gyanendra Verma, Saarthak Pandey, Satyarth Singh, Shashwat Maurya, and Shashwat Singh Rathour, all final-year students of the Computer Science & Engineering department, who demonstrated outstanding innovation, strategic planning, and engineering excellence. In the highly competitive Robowars – 30 Kg category, the team dominated the arena by defeating multiple strong opponents and clinching the Gold position, reflecting their superior robot design, technical expertise, and teamwork. This achievement marks a significant milestone for the SRMCM Robotics Club, as it highlights not only competitive success but also the institution’s emphasis on hands-on learning, disciplined engineering practices, strategic program planning, and a strong mentorship culture. SRMCM’s performance at PROMETEO 2026 further strengthens India’s growing presence in the field of robotics and technological innovation, while inspiring future students to pursue excellence and reinforcing the institution’s reputation as a hub of STEM education and innovation.",
     // guest: "Honorable Executive Director Er. Pankaj Agarwal, Honorable Additional Executive Director Er. Pooja Agarwal & Honorable Academic Consultant Ms. Aarushi Agarwal ",
   },
   {
@@ -924,7 +924,7 @@ export const newsData = [
     date: "18 FEB - 21 FEB 2026 ",
     title: "Abhivyakti 2026",
     description:
-      "Abhivyakti 2K26, the annual cultural fest of Shri Ramswaroop Memorial College of Engineering and Management (SRMCEM), was successfully organized from 18th February to 21st February 2026 with the theme “College Diaries,” celebrating the unforgettable memories, experiences, and vibrant journey of college life. The four-day fest witnessed enthusiastic participation from students in a variety of cultural, literary, and creative events such as dance, music, drama, fashion shows, and fun competitions, turning the campus into a hub of talent and energy. The festival beautifully reflected the emotions and nostalgia associated with student life while encouraging creativity and teamwork. The highlight of the event was the grand Star Night on 21st February, where popular singer Darshan Raval delivered a mesmerizing live performance, enthralling the audience with his hit songs and making the evening truly unforgettable. Abhivyakti 2K26 successfully captured the spirit of youth, creativity, and cherished college memories, leaving a lasting impression on everyone present.",
+      "Abhivyakti 2K26, the annual cultural fest of Shri Ramswaroop Memorial College of Engineering and Management (SRMCM), was successfully organized from 18th February to 21st February 2026 with the theme “College Diaries,” celebrating the unforgettable memories, experiences, and vibrant journey of college life. The four-day fest witnessed enthusiastic participation from students in a variety of cultural, literary, and creative events such as dance, music, drama, fashion shows, and fun competitions, turning the campus into a hub of talent and energy. The festival beautifully reflected the emotions and nostalgia associated with student life while encouraging creativity and teamwork. The highlight of the event was the grand Star Night on 21st February, where popular singer Darshan Raval delivered a mesmerizing live performance, enthralling the audience with his hit songs and making the evening truly unforgettable. Abhivyakti 2K26 successfully captured the spirit of youth, creativity, and cherished college memories, leaving a lasting impression on everyone present.",
   },
 
   // {

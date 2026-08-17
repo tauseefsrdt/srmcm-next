@@ -161,7 +161,7 @@ const CampusInfrastructure = () => {
             </h2>
 
             <p className={`${sectionDesc} ${isExpanded ? "line-clamp-none" : "line-clamp-2 sm:line-clamp-none"} text-white`}>
-              SRMCEM offers a modern learning environment designed to support academic excellence and holistic development. From AI-enabled laboratories, Robotics & IoT Labs, advanced engineering workshops and smart classrooms to digital libraries, Wi-Fi campus, hostels, sports complexes and innovation centres, every facility enhances practical learning. Students seeking an affordable engineering college in Lucknow experience world-class infrastructure without compromising on quality, making SRMCEM one of the best AKTU colleges for B.Tech.
+              SRMCM offers a modern learning environment designed to support academic excellence and holistic development. From AI-enabled laboratories, Robotics & IoT Labs, advanced engineering workshops and smart classrooms to digital libraries, Wi-Fi campus, hostels, sports complexes and innovation centres, every facility enhances practical learning. Students seeking an affordable engineering college in Lucknow experience world-class infrastructure without compromising on quality, making SRMCM one of the best AKTU colleges for B.Tech.
             </p>
             <button
               onClick={() => setIsExpanded(!isExpanded)}

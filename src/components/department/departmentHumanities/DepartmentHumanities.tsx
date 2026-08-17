@@ -14,7 +14,7 @@ import { feeStructureData } from "../../../data/FeeStructureData";
 const faqs = [
   {
     q: "Why should students choose the Humanities Department at the Best AKTU College in Lucknow?",
-    a: "The Department of Applied Science & Humanities at SRMCEM builds a strong foundation in Mathematics, Physics, Chemistry, English, and Communication Skills, helping first-year engineering students excel academically and professionally.",
+    a: "The Department of Applied Science & Humanities at SRMCM builds a strong foundation in Mathematics, Physics, Chemistry, English, and Communication Skills, helping first-year engineering students excel academically and professionally.",
   },
   {
     q: "Is the Humanities Department part of the AKTU curriculum?",
@@ -29,8 +29,8 @@ const faqs = [
     a: "The department focuses on technical communication, presentation skills, personality development, and professional ethics to prepare students for placements and higher education.",
   },
   {
-    q: "Does SRMCEM follow the latest AKTU syllabus for first-year engineering students?",
-    a: "Yes. As an AKTU-affiliated engineering college, SRMCEM follows the latest AKTU curriculum along with practical learning and continuous evaluation.",
+    q: "Does SRMCM follow the latest AKTU syllabus for first-year engineering students?",
+    a: "Yes. As an AKTU-affiliated engineering college, SRMCM follows the latest AKTU curriculum along with practical learning and continuous evaluation.",
   },
   {
     q: "Why are Applied Sciences important in engineering education?",
@@ -42,7 +42,7 @@ const faqs = [
   },
   {
     q: "Which is the best AKTU College in Lucknow for strong engineering fundamentals?",
-    a: "SRMCEM is considered among the leading AKTU-affiliated colleges in Lucknow because of its experienced faculty, modern laboratories, and industry-oriented teaching approach.",
+    a: "SRMCM is considered among the leading AKTU-affiliated colleges in Lucknow because of its experienced faculty, modern laboratories, and industry-oriented teaching approach.",
   },
   {
     q: "Are laboratory facilities available for first-year engineering students?",

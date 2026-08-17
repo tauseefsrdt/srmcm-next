@@ -17,7 +17,7 @@ const faqs = [
     a: "SRMCEM offers an industry-oriented Electrical Engineering program affiliated with AKTU, supported by experienced faculty and modern laboratories.",
   },
   {
-    q: "Does Electrical Engineering at SRMCEM follow the AKTU syllabus?",
+    q: "Does Electrical Engineering at SRMCM follow the AKTU syllabus?",
     a: "Yes. The department follows the latest AKTU curriculum with practical laboratory work, industrial visits, and project-based learning.",
   },
   {
@@ -37,7 +37,7 @@ const faqs = [
     a: "Yes. Graduates can prepare for PSU recruitment, UPSC ESE, SSC JE, State Electricity Boards, and other government engineering positions.",
   },
   {
-    q: "Does SRMCEM provide industrial exposure?",
+    q: "Does SRMCM provide industrial exposure?",
     a: "Yes. Students participate in industrial visits, technical workshops, internships, and industry interaction programs.",
   },
   {
@@ -49,7 +49,7 @@ const faqs = [
     a: "Yes. Admissions are conducted through UPTAC counselling according to AKTU norms.",
   },
   {
-    q: "Why choose SRMCEM for Electrical Engineering?",
+    q: "Why choose SRMCM for Electrical Engineering?",
     a: "Students benefit from the AKTU curriculum, experienced faculty, practical laboratories, technical training, and placement support.",
   },
 ];
