@@ -28,9 +28,9 @@ const cards: { video: string; title: string; desc: string; tag: string }[] = [
   },
   {
     video: placementStory,
-    title: 'SRMCEM Placement Success Stories',
+    title: 'SRMCM Placement Success Stories',
     desc: 'Discover how SRMCEM students transformed their careers through quality education, industry exposure, and successful placements at leading national and global organizations.',
-    tag: 'SRMCEM PLACEMENTS',
+    tag: 'SRMCM PLACEMENTS',
   },
 ];
 
